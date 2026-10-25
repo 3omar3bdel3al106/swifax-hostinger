@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-ar="الوظائف | Swifax">Careers | Swifax</title>
+    <link rel="icon" type="image/png" href="Pictures/swifax.logo.png">
+    <link rel="apple-touch-icon" href="Pictures/swifax.logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css?v=8">
+    <link rel="stylesheet" href="css/careers.css?v=4">
+</head>
+<body>
+
+<!--
+    ===== طريقة الترجمة =====
+    النص الإنجليزي بتكتبه جوه العنصر عادي، والعربي في data-ar
+    مثال:  <h3 data-ar="مندوب مبيعات">Sales Representative</h3>
+    للـ placeholder:  data-ar-placeholder="..."
+-->
+
+<!-- =================== NAVBAR =================== -->
+<nav dir="ltr" class="navbar navbar-expand-lg navbar-light bg-white main-navbar sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="/">
+            <img src="Pictures/swifax.logo.png" alt="Swifax Logo">
+        </a>
+
+        <div class="d-flex align-items-center gap-3 ms-auto ms-lg-0 order-lg-last">
+            <div class="social-icons d-flex gap-3">
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/share/19FSVRRRHD/" target="_blank">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/swifax_chocolates?igsh=bHkxYjF3cWhtOTJw" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <!-- TikTok -->
+                <!-- <a href="https://www.tiktok.com/@moltobellachocolate" target="_blank">
+                    <i class="fab fa-tiktok"></i>
+                </a> -->
+
+                <!-- WhatsApp -->
+                <a href="https://wa.me/201103366186" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <!-- <a href="tel:201103366186"><i class="fas fa-phone"></i></a> -->
+                <a href="https://maps.app.goo.gl/VJZpeL46K47zv9J59?g_st=ic" target="_blank" rel="noopener noreferrer"><i class="fas fa-map-marker-alt"></i></a>
+            </div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+
+        <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+            <ul class="navbar-nav gap-3">
+                <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="/#about">About</a></li>
+
+                <li class="nav-item dropdown products-dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="productsDropdown"
+                        role="button" data-bs-toggle="dropdown" aria-expanded="false">Brands</a>
+                    <ul class="dropdown-menu products-dropdown-menu" aria-labelledby="productsDropdown">
+                        <li><a class="dropdown-item" href="moltobella"><img src="Pictures/Untitled design (8).png" alt="Moltobella"></a></li>
+                        <li><a class="dropdown-item" href="swicook"><img src="Pictures/Untitled design (3).png" alt="Swi Cook"></a></li>
+                        <li><a class="dropdown-item" href="juna"><img src="Pictures/Untitled design (6) (1).png" alt="juna Spread"></a></li>
+                        <li><a class="dropdown-item" href="pralinee"><img src="Pictures/Untitled design (5).png" alt="pralline choc"></a></li>
+                        <li><a class="dropdown-item" href="vanvelden"><img src="Pictures/Untitled design (4).png" alt="Van Velden"></a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown new-dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="newDropdown"
+                        role="button" data-bs-toggle="dropdown" aria-expanded="false">New</a>
+                    <ul class="dropdown-menu new-dropdown-menu" aria-labelledby="newDropdown">
+                        <li class="new-dropdown-item">
+                            <a href="moltobella#offers" class="new-dropdown-link">
+                                <img src="Pictures/ivory.jpeg" alt="Moltobella Ivory" class="new-dropdown-logo">
+                                <img src="Pictures/moltobella/new.png" alt="New" class="new-badge-img">
+                            </a>
+                        </li>
+                        <li class="new-dropdown-item">
+                            <a href="juna" class="new-dropdown-link">
+                                <img src="Pictures/5.png" alt="Juna Spread" class="new-dropdown-logo">
+                                <img src="Pictures/moltobella/new.png" alt="New" class="new-badge-img">
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="nav-item"><a class="nav-link" href="Services">Services</a></li>
+                <li class="nav-item"><a class="nav-link active" href="careers">Careers</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- =================== HERO =================== -->
+<section class="careers-hero">
+    <!-- 👇 صورة الخلفية: غيّر الـ src لأي صورة انت عايزها (هتظهر متغبشة لوحدها) -->
+    <img class="careers-hero-bg" src="Pictures/careers-hero.jpg" alt="">
+
+    <div class="careers-hero-overlay"></div>
+    <div class="container position-relative text-center">
+        <h1 class="careers-hero-title" data-ar="الوظائف">Careers</h1>
+        <nav class="careers-breadcrumb">
+            <a href="/" data-ar="الرئيسية">Home</a>
+            <i class="fas fa-chevron-right"></i>
+            <span data-ar="الوظائف">Careers</span>
+        </nav>
+    </div>
+</section>
+
+<!-- =================== JOBS + FORM =================== -->
+<section class="careers-section">
+    <div class="container">
+
+        <!-- Success message -->
+        <div id="successAlert" class="careers-success d-none">
+            <i class="fas fa-circle-check"></i>
+            <div>
+                <strong data-ar="تم إرسال طلبك بنجاح!">Application sent successfully!</strong>
+                <p data-ar="شكراً لتقديمك. سيقوم فريق الموارد البشرية بمراجعة سيرتك الذاتية والتواصل معك قريباً.">Thank you for applying. Our HR team will review your CV and contact you soon.</p>
+            </div>
+            <button type="button" class="careers-success-close" aria-label="Close">&times;</button>
+        </div>
+
+        <!-- Error message -->
+        <div id="errorAlert" class="careers-success careers-error d-none">
+            <i class="fas fa-circle-exclamation"></i>
+            <div>
+                <strong data-ar="لم يتم إرسال الطلب">Your application wasn't sent</strong>
+                <p data-ar="حدثت مشكلة أثناء الإرسال. تأكد من البيانات وأن الـ CV بصيغة PDF أو DOC أو DOCX وأقل من 5 ميجا، ثم حاول مرة أخرى.">Something went wrong. Please check your details and make sure your CV is a PDF, DOC or DOCX under 5MB, then try again.</p>
+            </div>
+            <button type="button" class="careers-success-close" aria-label="Close">&times;</button>
+        </div>
+
+        <div class="careers-heading text-center">
+            <span class="careers-badge" data-ar="الوظائف المتاحة">Vacancies / Careers</span>
+            <h2 data-ar-html="انضم <span>لفريقنا!</span>">Join <span>Our Team!</span></h2>
+            <p data-ar="نصنع في سويفاكس شوكولاتة فاخرة للمطاعم والكافيهات والفنادق ومصانع الأغذية. إذا كنت تحب الجودة وترغب في النمو مع فريق شغوف، يسعدنا أن نتعرف عليك.">At Swifax we craft premium chocolate for restaurants, cafés, hotels and food factories. If you love quality and want to grow with a passionate team, we'd love to hear from you.</p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Jobs -->
+            <div class="col-lg-8">
+                <div class="row g-4">
+
+                    <!-- وظيفة 1 -->
+                    <div class="col-md-6">
+                        <div class="job-card">
+                            <span class="job-type" data-ar="دوام كامل">Full Time</span>
+                            <h3 data-ar="مندوب مبيعات">Sales Representative</h3>
+                            <p data-ar="زيارة المطاعم والكافيهات والفنادق، وبناء علاقات قوية مع العملاء، وزيادة المبيعات في منطقتك.">Visit restaurants, cafés and hotels, build strong client relationships and grow B2B sales in your area.</p>
+                            <ul class="job-meta">
+                                <li><i class="fas fa-location-dot"></i> <span data-ar="العاشر من رمضان">10th of Ramadan</span></li>
+                                <li><i class="fas fa-briefcase"></i> <span data-ar="خبرة سنة على الأقل">1+ years</span></li>
+                            </ul>
+                            <button type="button" class="btn-apply" data-job="Sales Representative"><span data-ar="قدّم الآن">Apply Now</span> <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- وظيفة 2 -->
+                    <div class="col-md-6">
+                        <div class="job-card">
+                            <span class="job-type" data-ar="دوام كامل">Full Time</span>
+                            <h3 data-ar="مشرف معرض">Showroom Supervisor</h3>
+                            <p data-ar="إدارة التشغيل اليومي للمعرض، وقيادة الفريق، وتقديم تجربة مميزة لكل زائر.">Manage daily showroom operations, lead the team and give every visitor a premium experience.</p>
+                            <ul class="job-meta">
+                                <li><i class="fas fa-location-dot"></i> <span data-ar="العاشر من رمضان">10th of Ramadan</span></li>
+                                <li><i class="fas fa-briefcase"></i> <span data-ar="خبرة 3 سنوات على الأقل">3+ years</span></li>
+                            </ul>
+                            <button type="button" class="btn-apply" data-job="Showroom Supervisor"><span data-ar="قدّم الآن">Apply Now</span> <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- وظيفة 3 -->
+                    <div class="col-md-6">
+                        <div class="job-card">
+                            <span class="job-type" data-ar="دوام كامل / جزئي">Full Time / Part Time</span>
+                            <h3 data-ar="أخصائي تسويق">Marketing Specialist</h3>
+                            <p data-ar="تخطيط الحملات الإعلانية، وإدارة السوشيال ميديا، والمساعدة في وصول براند Swifax لعملاء جدد.">Plan campaigns, manage our social media and help bring the Swifax brand to new customers.</p>
+                            <ul class="job-meta">
+                                <li><i class="fas fa-location-dot"></i> <span data-ar="العاشر من رمضان">10th of Ramadan</span></li>
+                                <li><i class="fas fa-briefcase"></i> <span data-ar="خبرة سنتين على الأقل">2+ years</span></li>
+                            </ul>
+                            <button type="button" class="btn-apply" data-job="Marketing Specialist"><span data-ar="قدّم الآن">Apply Now</span> <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- وظيفة 4 -->
+                    <div class="col-md-6">
+                        <div class="job-card">
+                            <span class="job-type" data-ar="دوام كامل">Full Time</span>
+                            <h3 data-ar="فني إنتاج شوكولاتة">Chocolate Production Technician</h3>
+                            <p data-ar="تشغيل خطوط الإنتاج، والالتزام بمعايير الجودة، والمساهمة في تقديم منتجات بجودة ثابتة وطعم مميز.">Operate production lines, follow quality standards and help deliver consistent, delicious products.</p>
+                            <ul class="job-meta">
+                                <li><i class="fas fa-location-dot"></i> <span data-ar="العاشر من رمضان">10th of Ramadan</span></li>
+                                <li><i class="fas fa-briefcase"></i> <span data-ar="خبرة سنة على الأقل">1+ years</span></li>
+                            </ul>
+                            <button type="button" class="btn-apply" data-job="Chocolate Production Technician"><span data-ar="قدّم الآن">Apply Now</span> <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Application Form -->
+            <div class="col-lg-4">
+                <div class="apply-card" id="applyCard">
+                    <div class="apply-card-header" data-ar="انضم لفريقنا">Join Our Team</div>
+
+                    <form id="careersForm" novalidate>
+
+                        <!-- فخ للروبوتات (مخفي) -->
+                        <input type="text" name="_honey" class="d-none" tabindex="-1" autocomplete="off">
+
+                        <div class="field">
+                            <input type="text" name="Full Name" id="fullName" placeholder="Your Name *" data-ar-placeholder="الاسم بالكامل *" required>
+                            <small class="error-msg" data-ar="من فضلك اكتب اسمك">Please enter your name</small>
+                        </div>
+
+                        <div class="field">
+                            <input type="email" name="email" id="email" placeholder="Your Email *" data-ar-placeholder="البريد الإلكتروني *" required>
+                            <small class="error-msg" data-ar="من فضلك اكتب بريد إلكتروني صحيح">Please enter a valid email</small>
+                        </div>
+
+                        <div class="field">
+                            <input type="tel" name="Phone" id="phone" placeholder="Phone Number *" data-ar-placeholder="رقم الموبايل *" required>
+                            <small class="error-msg" data-ar="من فضلك اكتب رقم الموبايل">Please enter your phone number</small>
+                        </div>
+
+                        <div class="field">
+                            <!-- الـ value بالإنجليزي عشان يوصل ثابت في الإيميل، والنص اللي بيظهر بيتترجم -->
+                            <select name="Position" id="position" required>
+                                <option value="" selected disabled data-ar="اختر الوظيفة *">Select Position *</option>
+                                <option value="Sales Representative" data-ar="مندوب مبيعات">Sales Representative</option>
+                                <option value="Showroom Supervisor" data-ar="مشرف معرض">Showroom Supervisor</option>
+                                <option value="Marketing Specialist" data-ar="أخصائي تسويق">Marketing Specialist</option>
+                                <option value="Chocolate Production Technician" data-ar="فني إنتاج شوكولاتة">Chocolate Production Technician</option>
+                                <option value="Other" data-ar="أخرى">Other</option>
+                            </select>
+                            <small class="error-msg" data-ar="من فضلك اختر الوظيفة">Please choose a position</small>
+                        </div>
+
+                        <div class="field">
+                            <textarea name="Message" id="message" rows="4" placeholder="Tell us about yourself..." data-ar-placeholder="اكتب نبذة عنك..."></textarea>
+                        </div>
+
+                        <div class="field">
+                            <label class="cv-upload" for="cvFile">
+                                <i class="fas fa-cloud-arrow-up"></i>
+                                <span id="cvLabel" data-ar="ارفع السيرة الذاتية (CV) *">Upload your CV *</span>
+                                <small data-ar="PDF أو DOC أو DOCX — بحد أقصى 5 ميجا">PDF, DOC, DOCX — max 5MB</small>
+                            </label>
+                            <input type="file" name="attachment" id="cvFile" accept=".pdf,.doc,.docx" required hidden>
+                            <small class="error-msg" id="cvError"
+                                   data-ar="من فضلك ارفع السيرة الذاتية"
+                                   data-en-type="Only PDF, DOC or DOCX files are allowed"
+                                   data-ar-type="مسموح بملفات PDF أو DOC أو DOCX فقط"
+                                   data-en-size="File is too large (max 5MB)"
+                                   data-ar-size="حجم الملف كبير (الحد الأقصى 5 ميجا)">Please upload your CV</small>
+                        </div>
+
+                        <button type="submit" class="btn-send" id="sendBtn"
+                                data-en-sending="Sending..." data-ar-sending="جاري الإرسال...">
+                            <span class="btn-text" data-ar="إرسال الطلب">Send Application</span>
+                            <span class="spinner-border spinner-border-sm d-none" role="status"></span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =================== FOOTER =================== -->
+<!-- انسخ الـ footer من index.html وحطه هنا -->
+
+<!-- =================== زرار تغيير اللغة (ثابت) =================== -->
+<button type="button" class="lang-toggle" id="langToggle" aria-label="Change language">
+    <i class="fas fa-globe"></i>
+    <span data-ar="English">عربي</span>
+</button>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/careers.js?v=5"></script>
+</body>
+</html>

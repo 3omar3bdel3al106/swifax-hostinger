@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>juna</title>
+    <link rel="icon" type="image/png" href="Pictures/swifax.logo.png">
+    <link rel="apple-touch-icon" href="Pictures/swifax.logo.png">
+      <link rel="stylesheet" href="css/all.min.css">
+     <link rel="stylesheet" href="css/bootstrap.min.css">
+     <link rel="stylesheet" href="css/juna.css?v=5">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white main-navbar sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="#home">
+            <img src="Pictures/swifax.logo.png" alt="Swifax Logo">
+        </a>
+
+        <div class="d-flex align-items-center gap-3 ms-auto ms-lg-0 order-lg-last">
+            <div class="social-icons d-flex gap-3">
+                <!-- Facebook -->
+               <a href="https://www.facebook.com/share/19FSVRRRHD/?mibextid=wwXIfr
+                           Swifax Facebook" target="_blank">
+                           <i class="fab fa-facebook-f"></i>
+                 </a>
+
+                   <!-- Instagram -->
+                     <a href="https://www.instagram.com/swifax_chocolates?igsh=bHkxYjF3cWhtOTJw" target="_blank">
+                     <i class="fab fa-instagram"></i>
+                      </a>
+
+                    <!-- WhatsApp -->
+                     <a href="https://wa.me/201103366186" target="_blank">
+                     <i class="fab fa-whatsapp"></i>
+                    </a>
+                <!-- <a href="tel:201103366186"><i class="fas fa-phone"></i></a> -->
+                <a href="https://maps.app.goo.gl/VJZpeL46K47zv9J59?g_st=ic" target="_blank" rel="noopener noreferrer"><i class="fas fa-map-marker-alt"></i></a>
+            </div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+
+        <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+            <ul class="navbar-nav gap-3">
+                <li class="nav-item"><a class="nav-link active" href="/">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="/#about">About</a></li>
+
+                <li class="nav-item dropdown products-dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="productsDropdown"
+                        role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Brands
+                    </a>
+                    <ul class="dropdown-menu products-dropdown-menu" aria-labelledby="productsDropdown">
+                        <li><a class="dropdown-item" href="moltobella"><img src="Pictures/Untitled design (8).png" alt="Moltobella"></a></li>
+                        <li><a class="dropdown-item" href="swicook"><img src="Pictures/Untitled design (3).png" alt="Swi Cook"></a></li>
+                        <li><a class="dropdown-item" href="juna"><img src="Pictures/Untitled design (6) (1).png" alt="juna Spread"></a></li>
+                        <li><a class="dropdown-item" href="pralinee"><img src="Pictures/Untitled design (5).png" alt="pralline choc"></a></li>
+                        <li><a class="dropdown-item" href="vanvelden"><img src="Pictures/Untitled design (4).png" alt="Van Velden"></a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown new-dropdown ">
+                    <a class="nav-link dropdown-toggle" href="#" id="newDropdown"
+                        role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        New
+                    </a>
+                    <ul class="dropdown-menu new-dropdown-menu " aria-labelledby="newDropdown">
+                        <li class="new-dropdown-item">
+                            <a href="moltobella#offers" class="new-dropdown-link">
+                                <img src="Pictures/ivory.jpeg" alt="Moltobella Ivory" class="new-dropdown-logo">
+                                <img src="Pictures/moltobella/new.png" alt="New" class="new-badge-img">
+                            </a>
+                        </li>
+                        <li class="new-dropdown-item">
+                            <a href="juna" class="new-dropdown-link">
+                                <img src="Pictures/5.png" alt="Juna Spread" class="new-dropdown-logo">
+                                <img src="Pictures/moltobella/new.png" alt="New" class="new-badge-img">
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="nav-item"><a class="nav-link" href="Services">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="careers">Careers</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- ==================== LANGUAGE TOGGLE BUTTON ==================== -->
+<button id="translateBtn" class="lang-toggle-btn" onclick="toggleLanguage()" type="button">
+    <i class="fas fa-globe"></i>
+    <span id="langBtnText">العربية</span>
+</button>
+
+<div class="juna-page">
+
+    <!-- ==================== HEADER / LOGO ==================== -->
+    <header class="juna-header">
+        <div class="juna-logo-row">
+            <!-- ضع شعار Juna Spread هنا -->
+            <img src="Pictures/juna/LOGO.png" alt="Juna Spread" class="juna-logo">
+        </div>
+
+        <!-- شعار NEW — ثابت في أقصى يمين الصفحة. تحكم فيه بالكامل من كلاس juna-new-badge-position في الـ CSS (top / right / width) -->
+        <img src="Pictures/moltobella/new.png" alt="New" class="juna-new-badge juna-new-badge-position">
+
+        <hr class="juna-divider">
+        <p class="juna-tagline" data-en="Crafted for Innovation" data-ar="صُنعت للإبداع">Crafted for Innovation</p>
+    </header>
+
+    <!-- ==================== PRODUCTS GRID ==================== -->
+    <main class="juna-products">
+
+        <!-- 01 - Hazelnut & Cocoa powder Cream -->
+        <div class="juna-card jc-01">
+            <span class="juna-number">01</span>
+            <div class="juna-img-wrap">
+                <!-- ضع صورة منتج Hazelnut & Cocoa powder Cream (الحمراء) هنا -->
+                <img src="Pictures/juna/4.png" alt="Hazelnut & Cocoa powder Cream">
+            </div>
+            <h3 class="juna-title" data-en="Hazelnut &amp; Cocoa powder Cream" data-ar="كريمة البندق ومسحوق الكاكاو">Hazelnut &amp; Cocoa powder Cream</h3>
+            <p class="juna-ingredients-label" data-en="Ingredients:" data-ar="المكونات:">Ingredients:</p>
+            <p class="juna-ingredients-text" data-en="Cocoa butter sub. (Vegitable fats), Cocoa powder, Hazelnut paste, Full cream milk powder, Skimmed milk powder, Whey milk powder, Soya lecithien (E322), Hazelnut flavor, Vanilla." data-ar="سكر، بدائل زبدة الكاكاو (زيوت نباتية)، مسحوق الكاكاو، عجينة البندق، بودرة لبن كامل الدسم، بودرة لبن منزوع الدسم، مصل اللبن، ليسيثين الصويا (E322)، منكهات، فانيليا.">
+                Cocoa butter sub. (Vegitable fats), Cocoa powder, Hazelnut paste, Full cream milk powder, Skimmed milk powder, Whey milk powder, Soya lecithien (E322), Hazelnut flavor, Vanilla.
+            </p>
+            <p class="juna-allergen-note" data-en="(May contain allergens)" data-ar="(قد يحتوي على مسببات الحساسية)">(May contain allergens)</p>
+            <div class="juna-meta">
+                <span class="juna-meta-item"><i class="far fa-calendar-alt"></i> <span data-en="SHELF LIFE<br>1 YEAR" data-ar="مدة الصلاحية<br>سنة واحدة">SHELF LIFE<br>1 YEAR</span></span>
+                <span class="juna-meta-item"><i class="fas fa-snowflake"></i> <span data-en="STORAGE<br>Cool &amp; Dry Place" data-ar="التخزين<br>مكان بارد وجاف">STORAGE<br>Cool &amp; Dry Place</span></span>
+            </div>
+        </div>
+
+        <!-- 02 - Hazelnut & Milk Cream -->
+        <div class="juna-card jc-02">
+            <span class="juna-number">02</span>
+            <div class="juna-img-wrap">
+                <!-- ضع صورة منتج Hazelnut & Milk Cream (الصفراء) هنا -->
+                <img src="Pictures/juna/6.png" alt="Hazelnut & Milk Cream">
+            </div>
+            <h3 class="juna-title" data-en="Hazelnut &amp; Milk Cream" data-ar="كريمة البندق والحليب">Hazelnut &amp; Milk Cream</h3>
+            <p class="juna-ingredients-label" data-en="Ingredients:" data-ar="المكونات:">Ingredients:</p>
+            <p class="juna-ingredients-text" data-en="Sugar, Cocoa butter sub. (Vegetable fats), Full cream milk powder, Skimmed milk powder, Whey milk powder, Hazelnut paste, Hazelnut flavour, Soya lecithin (E322), Vanilla." data-ar="سكر، بدائل زبدة الكاكاو (زيوت نباتية)، بودرة لبن كامل الدسم، بودرة لبن منزوع الدسم، مصل اللبن، عجينة البندق، نكهة بندق، ليسيثين الصويا (E322)، فانيليا.">
+                Sugar, Cocoa butter sub. (Vegetable fats), Full cream milk powder, Skimmed milk powder, Whey milk powder, Hazelnut paste, Hazelnut flavour, Soya lecithin (E322), Vanilla.
+            </p>
+            <p class="juna-allergen-note" data-en="(May contain allergens)" data-ar="(قد يحتوي على مسببات الحساسية)">(May contain allergens)</p>
+            <div class="juna-meta">
+                <span class="juna-meta-item"><i class="far fa-calendar-alt"></i> <span data-en="SHELF LIFE<br>1 YEAR" data-ar="مدة الصلاحية<br>سنة واحدة">SHELF LIFE<br>1 YEAR</span></span>
+                <span class="juna-meta-item"><i class="fas fa-snowflake"></i> <span data-en="STORAGE<br>Cool &amp; Dry Place" data-ar="التخزين<br>مكان بارد وجاف">STORAGE<br>Cool &amp; Dry Place</span></span>
+            </div>
+        </div>
+
+        <!-- 03 - Pistachio Cream -->
+        <div class="juna-card jc-03">
+            <span class="juna-number">03</span>
+            <div class="juna-img-wrap">
+                <!-- ضع صورة منتج Pistachio Cream (الخضراء) هنا -->
+                <img src="Pictures/juna/7.png" alt="Pistachio Cream">
+            </div>
+            <h3 class="juna-title" data-en="Pistachio Cream" data-ar="كريمة الفستق">Pistachio Cream</h3>
+            <p class="juna-ingredients-label" data-en="Ingredients:" data-ar="المكونات:">Ingredients:</p>
+            <p class="juna-ingredients-text" data-en="Sugar, Cocoa butter sub. (Vegetable fats), Pistachio paste, Full milk powder, Skimmed milk powder, Whey milk powder, Pistachio flavour, Soya lecithin (E322), Vanilla." data-ar="سكر، بدائل زبدة الكاكاو (زيوت نباتية)، عجينة الفستق، بودرة لبن كامل الدسم، بودرة لبن منزوع الدسم، مصل اللبن، نكهة فستق، ليسيثين الصويا (E322)، فانيليا.">
+                Sugar, Cocoa butter sub. (Vegetable fats), Pistachio paste, Full milk powder, Skimmed milk powder, Whey milk powder, Pistachio flavour, Soya lecithin (E322), Vanilla.
+            </p>
+            <p class="juna-allergen-note" data-en="(May contain allergens)" data-ar="(قد يحتوي على مسببات الحساسية)">(May contain allergens)</p>
+            <div class="juna-meta">
+                <span class="juna-meta-item"><i class="far fa-calendar-alt"></i> <span data-en="SHELF LIFE<br>1 YEAR" data-ar="مدة الصلاحية<br>سنة واحدة">SHELF LIFE<br>1 YEAR</span></span>
+                <span class="juna-meta-item"><i class="fas fa-snowflake"></i> <span data-en="STORAGE<br>Cool &amp; Dry Place" data-ar="التخزين<br>مكان بارد وجاف">STORAGE<br>Cool &amp; Dry Place</span></span>
+            </div>
+        </div>
+
+        <!-- 04 - Roasted Coffee Cream -->
+        <div class="juna-card jc-04">
+            <span class="juna-number">04</span>
+            <div class="juna-img-wrap">
+                <!-- ضع صورة منتج Roasted Coffee Cream (البنية) هنا -->
+                <img src="Pictures/juna/3.png" alt="Roasted Coffee Cream">
+            </div>
+            <h3 class="juna-title" data-en="Roasted Coffee Cream" data-ar="كريمة القهوة المحمصة">Roasted Coffee Cream</h3>
+            <p class="juna-ingredients-label" data-en="Ingredients:" data-ar="المكونات:">Ingredients:</p>
+            <p class="juna-ingredients-text" data-en="Sugar, Cocoa butter sub. (Vegetable fats), Cocoa powder, Full cream milk powder, Skimmed milk powder, Whey milk powder, Roasted coffee beans, Soya lecithin (E322), Vanilla." data-ar="سكر، بدائل زبدة الكاكاو (زيوت نباتية)، مسحوق الكاكاو، القهوة، بودرة لبن منزوع الدسم، مصل اللبن، ليسيثين الصويا (E322)، فانيليا كريم.">
+                Sugar, Cocoa butter sub. (Vegetable fats), Cocoa powder, Full cream milk powder, Skimmed milk powder, Whey milk powder, Roasted coffee beans, Soya lecithin (E322), Vanilla.
+            </p>
+            <p class="juna-allergen-note" data-en="(May contain allergens)" data-ar="(قد يحتوي على مسببات الحساسية)">(May contain allergens)</p>
+            <div class="juna-meta">
+                <span class="juna-meta-item"><i class="far fa-calendar-alt"></i> <span data-en="SHELF LIFE<br>1 YEAR" data-ar="مدة الصلاحية<br>سنة واحدة">SHELF LIFE<br>1 YEAR</span></span>
+                <span class="juna-meta-item"><i class="fas fa-snowflake"></i> <span data-en="STORAGE<br>Cool &amp; Dry Place" data-ar="التخزين<br>مكان بارد وجاف">STORAGE<br>Cool &amp; Dry Place</span></span>
+            </div>
+        </div>
+
+        <!-- 05 - Almond Cream -->
+        <div class="juna-card jc-05">
+            <span class="juna-number">05</span>
+            <div class="juna-img-wrap">
+                <!-- ضع صورة منتج Almond Cream (الكهرمانية) هنا -->
+                <img src="Pictures/juna/8.png" alt="Almond Cream">
+            </div>
+            <h3 class="juna-title" data-en="Almond Cream" data-ar="كريمة اللوز">Almond Cream</h3>
+            <p class="juna-ingredients-label" data-en="Ingredients:" data-ar="المكونات:">Ingredients:</p>
+            <p class="juna-ingredients-text" data-en="Sugar, Cocoa butter sub. (Vegetable fats), Full cream milk powder, Skimmed milk powder, Almond paste, Whey milk powder, Soya lecithin (E322), Vanilla." data-ar="سكر، بدائل زبدة الكاكاو (زيوت نباتية)، بودرة لبن كامل الدسم، بودرة لبن منزوع الدسم، عجينة لوز، مصل اللبن، ليسيثين الصويا (E322)، فانيليا.">
+                Sugar, Cocoa butter sub. (Vegetable fats), Full cream milk powder, Skimmed milk powder, Almond paste, Whey milk powder, Soya lecithin (E322), Vanilla.
+            </p>
+            <p class="juna-allergen-note" data-en="(May contain allergens)" data-ar="(قد يحتوي على مسببات الحساسية)">(May contain allergens)</p>
+            <div class="juna-meta">
+                <span class="juna-meta-item"><i class="far fa-calendar-alt"></i> <span data-en="SHELF LIFE<br>1 YEAR" data-ar="مدة الصلاحية<br>سنة واحدة">SHELF LIFE<br>1 YEAR</span></span>
+                <span class="juna-meta-item"><i class="fas fa-snowflake"></i> <span data-en="STORAGE<br>Cool &amp; Dry Place" data-ar="التخزين<br>مكان بارد وجاف">STORAGE<br>Cool &amp; Dry Place</span></span>
+            </div>
+        </div>
+
+        <!-- 06 - Caramelized Biscuit & Cinnamon Cream -->
+        <div class="juna-card jc-06">
+            <span class="juna-number">06</span>
+            <div class="juna-img-wrap">
+                <!-- ضع صورة منتج Caramelized Biscuit & Cinnamon Cream (البرتقالية المحروقة) هنا -->
+                <img src="Pictures/juna/1.png" alt="Caramelized Biscuit & Cinnamon Cream">
+            </div>
+            <h3 class="juna-title" data-en="Caramelized Biscuit &amp; Cinnamon Cream" data-ar="كريمة البسكويت المكرمل والقرفة">Caramelized Biscuit &amp; Cinnamon Cream</h3>
+            <p class="juna-ingredients-label" data-en="Ingredients:" data-ar="المكونات:">Ingredients:</p>
+            <p class="juna-ingredients-text" data-en="Sugar, Caramelized Biscuit containing Gluten, Cocoa butter sub. (Vegetable fats), Cinnamon, Full cream milk powder, Skimmed milk powder, Whey milk powder, Soya lecithin (E322), Vanilla, added Flavors." data-ar="سكر، بسكويت مكرمل يحتوي على الجلوتين، بدائل زبدة الكاكاو (زيوت نباتية)، قرفة، بودرة لبن كامل الدسم، بودرة لبن منزوع الدسم، مصل اللبن، ليسيثين الصويا (E322)، فانيليا، منكهات.">
+                Sugar, Caramelized Biscuit containing Gluten, Cocoa butter sub. (Vegetable fats), Cinnamon, Full cream milk powder, Skimmed milk powder, Whey milk powder, Soya lecithin (E322), Vanilla, added Flavors.
+            </p>
+            <p class="juna-allergen-note" data-en="(May contain allergens)" data-ar="(قد يحتوي على مسببات الحساسية)">(May contain allergens)</p>
+            <div class="juna-meta">
+                <span class="juna-meta-item"><i class="far fa-calendar-alt"></i> <span data-en="SHELF LIFE<br>1 YEAR" data-ar="مدة الصلاحية<br>سنة واحدة">SHELF LIFE<br>1 YEAR</span></span>
+                <span class="juna-meta-item"><i class="fas fa-snowflake"></i> <span data-en="STORAGE<br>Cool &amp; Dry Place" data-ar="التخزين<br>مكان بارد وجاف">STORAGE<br>Cool &amp; Dry Place</span></span>
+            </div>
+        </div>
+
+        <!-- 07 - Biscuit & Cocoa Cream -->
+        <div class="juna-card jc-07">
+            <span class="juna-number">07</span>
+            <div class="juna-img-wrap">
+                <!-- ضع صورة منتج Biscuit & Cocoa Cream (الزرقاء) هنا -->
+                <img src="Pictures/juna/2.png" alt="Biscuit & Cocoa Cream">
+            </div>
+            <h3 class="juna-title" data-en="Biscuit &amp; Cocoa Cream" data-ar="كريمة البسكويت والكاكاو">Biscuit &amp; Cocoa Cream</h3>
+            <p class="juna-ingredients-label" data-en="Ingredients:" data-ar="المكونات:">Ingredients:</p>
+            <p class="juna-ingredients-text" data-en="Sugar, Crushed Oreo Biscuits containing Gluten, Cocoa butter sub. (Vegetable fats), Cocoa powder, Full cream milk powder, Skimmed milk powder, Whey milk powder, Soya lecithin (E322), Vanilla, added Flavors." data-ar="سكر، بسكويت أوريو مطحون يحتوي على الجلوتين، بدائل زبدة الكاكاو (زيوت نباتية)، مسحوق الكاكاو، بودرة لبن كامل الدسم، بودرة لبن منزوع الدسم، مصل اللبن، ليسيثين الصويا (E322)، فانيليا، منكهات.">
+                Sugar, Crushed Oreo Biscuits containing Gluten, Cocoa butter sub. (Vegetable fats), Cocoa powder, Full cream milk powder, Skimmed milk powder, Whey milk powder, Soya lecithin (E322), Vanilla, added Flavors.
+            </p>
+            <p class="juna-allergen-note" data-en="(May contain allergens)" data-ar="(قد يحتوي على مسببات الحساسية)">(May contain allergens)</p>
+            <div class="juna-meta">
+                <span class="juna-meta-item"><i class="far fa-calendar-alt"></i> <span data-en="SHELF LIFE<br>1 YEAR" data-ar="مدة الصلاحية<br>سنة واحدة">SHELF LIFE<br>1 YEAR</span></span>
+                <span class="juna-meta-item"><i class="fas fa-snowflake"></i> <span data-en="STORAGE<br>Cool &amp; Dry Place" data-ar="التخزين<br>مكان بارد وجاف">STORAGE<br>Cool &amp; Dry Place</span></span>
+            </div>
+        </div>
+
+        <!-- 08 - Peanut Butter -->
+        <div class="juna-card jc-08">
+            <span class="juna-number">08</span>
+            <div class="juna-img-wrap">
+                <!-- ضع صورة منتج Peanut Butter (البنفسجية) هنا -->
+                <img src="Pictures/juna/5.png" alt="Peanut Butter">
+            </div>
+            <h3 class="juna-title" data-en="Peanut Butter" data-ar="زبدة الفول السوداني">Peanut Butter</h3>
+            <p class="juna-ingredients-label" data-en="Ingredients:" data-ar="المكونات:">Ingredients:</p>
+            <p class="juna-ingredients-text" data-en="Peanut, Cocoa butter sub. (Vegitable fats), Full cream milk powder, Skimmed milk powder, Sugar, Whey milk powder, Soya lecithien (E322), Vanilla." data-ar="سكر، فول سوداني، بدائل زبدة الكاكاو (زيوت نباتية)، بودرة لبن كامل الدسم، بودرة لبن منزوع الدسم، مصل اللبن، فانيليا، ليسيثين الصويا (E322)، منكهات.">
+                Peanut, Cocoa butter sub. (Vegitable fats), Full cream milk powder, Skimmed milk powder, Sugar, Whey milk powder, Soya lecithien (E322), Vanilla.
+            </p>
+            <p class="juna-allergen-note" data-en="(May contain allergens)" data-ar="(قد يحتوي على مسببات الحساسية)">(May contain allergens)</p>
+            <div class="juna-meta">
+                <span class="juna-meta-item"><i class="far fa-calendar-alt"></i> <span data-en="SHELF LIFE<br>1 YEAR" data-ar="مدة الصلاحية<br>سنة واحدة">SHELF LIFE<br>1 YEAR</span></span>
+                <span class="juna-meta-item"><i class="fas fa-snowflake"></i> <span data-en="STORAGE<br>Cool &amp; Dry Place" data-ar="التخزين<br>مكان بارد وجاف">STORAGE<br>Cool &amp; Dry Place</span></span>
+            </div>
+        </div>
+
+        <!-- 09 - White Chocolate Cream -->
+        <div class="juna-card jc-09">
+            <span class="juna-number">09</span>
+            <div class="juna-img-wrap">
+                <!-- ضع صورة منتج White Chocolate Cream (البيج) هنا -->
+                <img src="Pictures/juna/9.png" alt="White Chocolate Cream">
+            </div>
+            <h3 class="juna-title" data-en="White Chocolate Cream" data-ar="كريمة بيضاء">White Chocolate Cream</h3>
+            <p class="juna-ingredients-label" data-en="Ingredients:" data-ar="المكونات:">Ingredients:</p>
+            <p class="juna-ingredients-text" data-en="Sugar, Cocoa butter sub. (Vegetable fats), Full cream milk powder, Skimmed milk powder, Whey milk powder, Soya lecithin (E322), Vanilla - Flavors." data-ar="سكر، بدائل زبدة الكاكاو (زيوت نباتية)، بودرة لبن كامل الدسم، بودرة لبن منزوع الدسم، مصل اللبن، ليسيثين الصويا (E322)، فانيليا، منكهات.">
+                Sugar, Cocoa butter sub. (Vegetable fats), Full cream milk powder, Skimmed milk powder, Whey milk powder, Soya lecithin (E322), Vanilla - Flavors.
+            </p>
+            <p class="juna-allergen-note" data-en="(May contain allergens)" data-ar="(قد يحتوي على مسببات الحساسية)">(May contain allergens)</p>
+            <div class="juna-meta">
+                <span class="juna-meta-item"><i class="far fa-calendar-alt"></i> <span data-en="SHELF LIFE<br>1 YEAR" data-ar="مدة الصلاحية<br>سنة واحدة">SHELF LIFE<br>1 YEAR</span></span>
+                <span class="juna-meta-item"><i class="fas fa-snowflake"></i> <span data-en="STORAGE<br>Cool &amp; Dry Place" data-ar="التخزين<br>مكان بارد وجاف">STORAGE<br>Cool &amp; Dry Place</span></span>
+            </div>
+        </div>
+
+        <!-- 10 - Dark Chocolate Cream -->
+        <div class="juna-card jc-10">
+            <span class="juna-number">10</span>
+            <div class="juna-img-wrap">
+                <!-- ضع صورة منتج Dark Chocolate Cream (البنية الغامقة) هنا -->
+                <img src="Pictures/juna/10.png" alt="Dark Chocolate Cream">
+            </div>
+            <h3 class="juna-title" data-en="Dark Chocolate Cream" data-ar="كريمة غامقة">Dark Chocolate Cream</h3>
+            <p class="juna-ingredients-label" data-en="Ingredients:" data-ar="المكونات:">Ingredients:</p>
+            <p class="juna-ingredients-text" data-en="Sugar, Cocoa butter sub. (Vegetable fats), Cocoa powder, Soya lecithin (E322), Vanilla - Flavors." data-ar="سكر، بدائل زبدة الكاكاو (زيوت نباتية)، مسحوق الكاكاو، ليسيثين الصويا (E322)، فانيليا، منكهات.">
+                Sugar, Cocoa butter sub. (Vegetable fats), Cocoa powder, Soya lecithin (E322), Vanilla - Flavors.
+            </p>
+            <p class="juna-allergen-note" data-en="(May contain allergens)" data-ar="(قد يحتوي على مسببات الحساسية)">(May contain allergens)</p>
+            <div class="juna-meta">
+                <span class="juna-meta-item"><i class="far fa-calendar-alt"></i> <span data-en="SHELF LIFE<br>1 YEAR" data-ar="مدة الصلاحية<br>سنة واحدة">SHELF LIFE<br>1 YEAR</span></span>
+                <span class="juna-meta-item"><i class="fas fa-snowflake"></i> <span data-en="STORAGE<br>Cool &amp; Dry Place" data-ar="التخزين<br>مكان بارد وجاف">STORAGE<br>Cool &amp; Dry Place</span></span>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- ==================== DOWNLOAD BROCHURE ==================== -->
+    <section class="juna-actions">
+        <!-- غيّر المسار ده لملف الـ PDF الحقيقي بتاعك -->
+        <a href="Pictures/جونا كتالوج (2).pdf" download class="juna-download-btn">
+            <span class="juna-download-icon"><i class="fas fa-cloud-download-alt"></i></span>
+            <span data-en="DOWNLOAD BROCHURE" data-ar="تحميل الكتالوج">DOWNLOAD BROCHURE</span>
+        </a>
+
+        <!-- ==================== FIND JUNA AT ==================== -->
+    </section>
+
+</div>
+
+     <script src="js/bootstrap.bundle.min.js"></script>
+     <script src="js/juna.js?v=2"></script>
+</body>
+</html>

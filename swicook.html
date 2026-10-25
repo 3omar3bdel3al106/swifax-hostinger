@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swicook</title>
+    <link rel="icon" type="image/png" href="Pictures/swifax.logo.png">
+    <link rel="apple-touch-icon" href="Pictures/swifax.logo.png">
+       <link rel="stylesheet" href="css/all.min.css">
+     <link rel="stylesheet" href="css/bootstrap.min.css">
+     <link rel="stylesheet" href="css/swicook.css?v=7">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white main-navbar sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="#home">
+            <img src="Pictures/swifax.logo.png" alt="Swifax Logo">
+        </a>
+
+        <div class="d-flex align-items-center gap-3 ms-auto ms-lg-0 order-lg-last">
+            <div class="social-icons d-flex gap-3">
+                <!-- Facebook -->
+               <a href="https://www.facebook.com/share/19FSVRRRHD/?mibextid=wwXIfr
+                           Swifax Facebook" target="_blank">
+                           <i class="fab fa-facebook-f"></i>
+                 </a>
+
+                   <!-- Instagram -->
+                     <a href="https://www.instagram.com/swifax_chocolates?igsh=bHkxYjF3cWhtOTJw" target="_blank">
+                     <i class="fab fa-instagram"></i>
+                      </a>
+
+                    <!-- WhatsApp -->
+                     <a href="https://wa.me/201103366186" target="_blank">
+                     <i class="fab fa-whatsapp"></i>
+                    </a>
+                <!-- <a href="tel:201103366186"><i class="fas fa-phone"></i></a> -->
+                <a href="https://maps.app.goo.gl/VJZpeL46K47zv9J59?g_st=ic" target="_blank" rel="noopener noreferrer"><i class="fas fa-map-marker-alt"></i></a>
+            </div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+
+        <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+            <ul class="navbar-nav gap-3">
+                <li class="nav-item"><a class="nav-link active" href="/">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="/#about">About</a></li>
+
+                <li class="nav-item dropdown products-dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="productsDropdown"
+                        role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Brands
+                    </a>
+                    <ul class="dropdown-menu products-dropdown-menu" aria-labelledby="productsDropdown">
+                        <li><a class="dropdown-item" href="moltobella"><img src="Pictures/Untitled design (8).png" alt="Moltobella"></a></li>
+                        <li><a class="dropdown-item" href="swicook"><img src="Pictures/Untitled design (3).png" alt="Swi Cook"></a></li>
+                        <li><a class="dropdown-item" href="juna"><img src="Pictures/Untitled design (6) (1).png" alt="juna Spread"></a></li>
+                        <li><a class="dropdown-item" href="pralinee"><img src="Pictures/Untitled design (5).png" alt="pralline choc"></a></li>
+                        <li><a class="dropdown-item" href="vanvelden"><img src="Pictures/Untitled design (4).png" alt="Van Velden"></a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown new-dropdown ">
+                    <a class="nav-link dropdown-toggle" href="#" id="newDropdown"
+                        role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        New
+                    </a>
+                    <ul class="dropdown-menu new-dropdown-menu " aria-labelledby="newDropdown">
+                        <li class="new-dropdown-item">
+                            <a href="moltobella#offers" class="new-dropdown-link">
+                                <img src="Pictures/ivory.jpeg" alt="Moltobella Ivory" class="new-dropdown-logo">
+                                <img src="Pictures/moltobella/new.png" alt="New" class="new-badge-img">
+                            </a>
+                        </li>
+                        <li class="new-dropdown-item">
+                            <a href="juna" class="new-dropdown-link">
+                                <img src="Pictures/5.png" alt="Juna Spread" class="new-dropdown-logo">
+                                <img src="Pictures/moltobella/new.png" alt="New" class="new-badge-img">
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="nav-item"><a class="nav-link" href="Services">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="careers">Careers</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- ==================== LANGUAGE TOGGLE BUTTON ==================== -->
+<button id="translateBtn" class="lang-toggle-btn" onclick="toggleLanguage()" type="button">
+    <i class="fas fa-globe"></i>
+    <span id="langBtnText">العربية</span>
+</button>
+
+<div class="swicook-page">
+
+    <!-- ==================== HEADER / LOGO ==================== -->
+    <header class="swicook-header">
+        <div class="swicook-logo-badge">
+            <!-- ضع لوجو SWI COOK هنا (نسخة بيضاء تظهر على خلفية حمراء) -->
+            <img src="Pictures/swicook/LOGO.png" alt="Swi Cook">
+            <!-- <div class="swicook-since">SINCE 1986</div> -->
+        </div>
+        <p class="swicook-tagline" data-en="Crafted for Baking, Decorating &amp; Creativity" data-ar="صُنعت للخبز والتزيين والإبداع">Crafted for Baking, Decorating &amp; Creativity</p>
+    </header>
+
+    <!-- ==================== PRODUCTS ==================== -->
+    <main class="swicook-products">
+
+        <!-- 01 - Plain Cooking Chocolate -->
+        <div class="swicook-card sw-plain">
+            <div class="sw-img sw-package">
+                <!-- ضع صورة عبوة Plain Cooking Chocolate هنا -->
+                <img src="Pictures/swicook/11.png" alt="Swi Cook Plain Cooking Chocolate">
+            </div>
+            <div class="sw-text">
+                <span class="sw-number">01</span>
+                <h2 class="sw-title" data-en="Plain Cooking Chocolate" data-ar="شوكولاتة طهي سادة">Plain Cooking Chocolate</h2>
+                <p class="sw-subtitle" data-en="Rich chocolate, perfect for all your baking needs." data-ar="شوكولاتة غنية، مثالية لجميع احتياجات الخبز.">Rich chocolate, perfect for all your baking needs.</p>
+                <div class="sw-meta-row">
+                    <div class="sw-ingredients">
+                        <p class="sw-ingredients-label" data-en="Ingredients:" data-ar="المكونات:">Ingredients:</p>
+                        <p class="sw-ingredients-text" data-en="Sugar, Cocoa Butter Substitute, Cocoa Powder, Lecithin, Vanillin" data-ar="سكر، بديل زبدة الكاكاو، بودرة الكاكاو، ليسيثين، فانيليا">Sugar, Cocoa Butter Substitute, Cocoa Powder, Lecithin, Vanillin</p>
+                    </div>
+                    <div class="sw-meta-icons">
+                        <span class="sw-meta-item"><i class="far fa-calendar-alt"></i> <span data-en="SHELF LIFE<br>1 YEAR" data-ar="مدة الصلاحية<br>سنة واحدة">SHELF LIFE<br>1 YEAR</span></span>
+                        <span class="sw-meta-item"><i class="fas fa-snowflake"></i> <span data-en="STORAGE<br>Cool &amp; Dry Place" data-ar="التخزين<br>مكان بارد وجاف">STORAGE<br>Cool &amp; Dry Place</span></span>
+                    </div>
+                </div>
+            </div>
+            <div class="sw-img sw-pour">
+                <!-- ضع صورة الشوكولاتة السايلة (Plain) هنا -->
+                <img src="Pictures/swicook/1.png" alt="Plain Chocolate Pour">
+            </div>
+        </div>
+
+        <!-- 02 - Milk Cooking Chocolate -->
+        <div class="swicook-card sw-milk">
+            <div class="sw-img sw-package">
+                <!-- ضع صورة عبوة Milk Cooking Chocolate هنا -->
+                <img src="Pictures/swicook/22.png" alt="Swi Cook Milk Cooking Chocolate">
+            </div>
+            <div class="sw-text">
+                <span class="sw-number">02</span>
+                <h2 class="sw-title" data-en="Milk Cooking Chocolate" data-ar="شوكولاتة طهي بالحليب">Milk Cooking Chocolate</h2>
+                <p class="sw-subtitle" data-en="Creamy milk chocolate with a smooth melt and delicious taste." data-ar="شوكولاتة حليب كريمية بقوام ناعم ومذاق لذيذ.">Creamy milk chocolate with a smooth melt and delicious taste.</p>
+                <div class="sw-meta-row">
+                    <div class="sw-ingredients">
+                        <p class="sw-ingredients-label" data-en="Ingredients:" data-ar="المكونات:">Ingredients:</p>
+                        <p class="sw-ingredients-text" data-en="Sugar, Cocoa Butter Substitute (Vegetable Oils), Cocoa Powder, Milk Powder, Lecithin, Vanillin." data-ar="سكر، بديل زبدة الكاكاو (زيوت نباتية)، بودرة الكاكاو، بودرة اللبن، ليسيثين، فانيليا.">Sugar, Cocoa Butter Substitute (Vegetable Oils), Cocoa Powder, Milk Powder, Lecithin, Vanillin.</p>
+                    </div>
+                    <div class="sw-meta-icons">
+                        <span class="sw-meta-item"><i class="far fa-calendar-alt"></i> <span data-en="SHELF LIFE<br>1 YEAR" data-ar="مدة الصلاحية<br>سنة واحدة">SHELF LIFE<br>1 YEAR</span></span>
+                        <span class="sw-meta-item"><i class="fas fa-snowflake"></i> <span data-en="STORAGE<br>Cool &amp; Dry Place" data-ar="التخزين<br>مكان بارد وجاف">STORAGE<br>Cool &amp; Dry Place</span></span>
+                    </div>
+                </div>
+            </div>
+            <div class="sw-img sw-pour">
+                <!-- ضع صورة الشوكولاتة السايلة بالحليب هنا -->
+                <img src="Pictures/swicook/2.png" alt="Milk Chocolate Pour">
+            </div>
+        </div>
+
+        <!-- 03 - Dark Cooking Chocolate -->
+        <div class="swicook-card sw-dark">
+            <div class="sw-img sw-package">
+                <!-- ضع صورة عبوة Dark Cooking Chocolate هنا -->
+                <img src="Pictures/swicook/33.png" alt="Swi Cook Dark Cooking Chocolate">
+            </div>
+            <div class="sw-text">
+                <span class="sw-number">03</span>
+                <h2 class="sw-title" data-en="Dark Cooking Chocolate" data-ar="شوكولاتة طهي غامقة (دارك)">Dark Cooking Chocolate</h2>
+                <p class="sw-subtitle" data-en="Intense dark chocolate with extra cocoa for a deep and rich chocolate flavor." data-ar="شوكولاتة غامقة بنكهة كاكاو مكثفة لطعم عميق وغني.">Intense dark chocolate with extra cocoa for a deep and rich chocolate flavor.</p>
+                <div class="sw-meta-row">
+                    <div class="sw-ingredients">
+                        <p class="sw-ingredients-label" data-en="Ingredients:" data-ar="المكونات:">Ingredients:</p>
+                        <p class="sw-ingredients-text" data-en="Sugar, Cocoa Butter Substitute (Vegetable Oils), Cocoa Powder, Lecithin, Vanillin" data-ar="سكر، بديل زبدة الكاكاو (زيوت نباتية)، بودرة الكاكاو، ليسيثين، فانيليا">Sugar, Cocoa Butter Substitute (Vegetable Oils), Cocoa Powder, Lecithin, Vanillin</p>
+                    </div>
+                    <div class="sw-meta-icons">
+                        <span class="sw-meta-item"><i class="far fa-calendar-alt"></i> <span data-en="SHELF LIFE<br>1 YEAR" data-ar="مدة الصلاحية<br>سنة واحدة">SHELF LIFE<br>1 YEAR</span></span>
+                        <span class="sw-meta-item"><i class="fas fa-snowflake"></i> <span data-en="STORAGE<br>Cool &amp; Dry Place" data-ar="التخزين<br>مكان بارد وجاف">STORAGE<br>Cool &amp; Dry Place</span></span>
+                    </div>
+                </div>
+            </div>
+            <div class="sw-img sw-pour">
+                <!-- ضع صورة الشوكولاتة السايلة الغامقة هنا -->
+                <img src="Pictures/swicook/3.png" alt="Dark Chocolate Pour">
+            </div>
+        </div>
+
+        <!-- 04 - White Cooking Chocolate -->
+        <div class="swicook-card sw-white">
+            <div class="sw-img sw-package">
+                <!-- ضع صورة عبوة White Cooking Chocolate هنا -->
+                <img src="Pictures/swicook/44.png" alt="Swi Cook White Cooking Chocolate">
+            </div>
+            <div class="sw-text">
+                <span class="sw-number">04</span>
+                <h2 class="sw-title" data-en="White Cooking Chocolate" data-ar="شوكولاتة طهي بيضاء">White Cooking Chocolate</h2>
+                <p class="sw-subtitle" data-en="Smooth white chocolate perfect for delicate recipes and elegant decorations." data-ar="شوكولاتة بيضاء ناعمة مثالية للوصفات الرقيقة والتزيينات الأنيقة.">Smooth white chocolate perfect for delicate recipes and elegant decorations.</p>
+                <div class="sw-meta-row">
+                    <div class="sw-ingredients">
+                        <p class="sw-ingredients-label" data-en="Ingredients:" data-ar="المكونات:">Ingredients:</p>
+                        <p class="sw-ingredients-text" data-en="Sugar, Cocoa Butter Substitute, Milk Powder, Lecithin, Vanillin." data-ar="سكر، بديل زبدة الكاكاو، بودرة اللبن، ليسيثين، فانيليا.">Sugar, Cocoa Butter Substitute, Milk Powder, Lecithin, Vanillin.</p>
+                    </div>
+                    <div class="sw-meta-icons">
+                        <span class="sw-meta-item"><i class="far fa-calendar-alt"></i> <span data-en="SHELF LIFE<br>1 YEAR" data-ar="مدة الصلاحية<br>سنة واحدة">SHELF LIFE<br>1 YEAR</span></span>
+                        <span class="sw-meta-item"><i class="fas fa-snowflake"></i> <span data-en="STORAGE<br>Cool &amp; Dry Place" data-ar="التخزين<br>مكان بارد وجاف">STORAGE<br>Cool &amp; Dry Place</span></span>
+                    </div>
+                </div>
+            </div>
+            <div class="sw-img sw-pour">
+                <!-- ضع صورة الشوكولاتة البيضاء السايلة هنا -->
+                <img src="Pictures/swicook/4.png" alt="White Chocolate Pour">
+            </div>
+        </div>
+
+    </main>
+
+    <!-- ==================== HOW TO USE ==================== -->
+    <section class="swicook-howto">
+        <div class="howto-left">
+            <h2 data-en="How<br>To<br>Use?" data-ar="طريقة<br>الاستخدام">How<br>To<br>Use?</h2>
+            <hr>
+            <p data-en="Simple steps to  create the perfect chocolate experience." data-ar="خطوات بسيطة لتحضير تجربة الشوكولاتة المثالية.">Simple steps to  create the perfect chocolate experience.</p>
+            <div class="howto-img">
+                <!-- ضع صورة وعاء الشوكولاتة المخفوقة هنا -->
+                <img src="Pictures/swicook/png/5.png" alt="Melting chocolate">
+            </div>
+        </div>
+        <div class="howto-steps">
+            <div class="howto-step">
+                <span class="step-num">01</span>
+                <span class="step-icon">
+                    <!-- ضع لوجو/أيقونة القطع هنا -->
+                    <img src="Pictures/swicook/png/11.png" alt="Cut">
+                </span>
+                <p data-en="Cut Swicook chocolate into pieces that are as equal in size as possible." data-ar="تُقطع شوكولاتة سويكوك إلى قطع متساوية الحجم قدر الإمكان.">  &nbsp; &nbsp;&nbsp;  &nbsp; &nbsp;&nbsp;Cut Swicook chocolate <br/> &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;&nbsp;  into pieces that are as <br> &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;&nbsp;  equal in size as possible.</p>
+            </div>
+            <div class="howto-step">
+                <span class="step-num">02</span>
+                <span class="step-icon">
+                    <!-- ضع لوجو/أيقونة النار هنا -->
+                    <img src="Pictures/swicook/png/2.png" alt="Heat">
+                </span>
+                <p data-en="Place the chocolate pieces in a water bath over low heat, stirring continuously until fully melted." data-ar="توضع قطع الشوكولاتة في حمام مائي على نار هادئة مع التقليب المستمر حتى تذوب تماماً.">Place the chocolate pieces <br> in a water bath over low heat, stirring continuously until <br> fully melted.</p>
+            </div>
+            <div class="howto-step">
+                <span class="step-num">03</span>
+                <span class="step-icon">
+                    <!-- ضع لوجو/أيقونة التقليب هنا -->
+                    <img src="Pictures/swicook/png/3.png" alt="Stir">
+                </span>
+                <p data-en="Keep stirring until the chocolate becomes smooth and fully liquid." data-ar="استمر في التقليب حتى تصبح الشوكولاتة ناعمة وسائلة تماماً."> &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;&nbsp;Keep stirring until <br> &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;&nbsp; the   chocolate becomes <br> &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;&nbsp; smooth and fully liquid.</p>
+            </div>
+            <div class="howto-step">
+                <span class="step-num">04</span>
+                <span class="step-icon">
+                    <!-- ضع لوجو/أيقونة النقطة/الزيت هنا -->
+                    <img src="Pictures/swicook/png/444.png" alt="Oil">
+                </span>
+                <p data-en="Note: A small amount of sunflower oil can be added to increase chocolate liquidity." data-ar="ملحوظة: يمكن إضافة كمية صغيرة من زيت عباد الشمس لزيادة سيولة الشوكولاتة."> &nbsp;Note: A small amount <br> of   sunflower oil can be added  to increase chocolate liquidity.</p>
+            </div>
+        </div>
+    </section>
+<hr>
+    <!-- ==================== CAUTIONS / STORAGE / VALIDITY ==================== -->
+    <section class="swicook-notes">
+        <div class="swicook-notes-card">
+            <div>
+                <div class="note-icon"><i class="fas fa-exclamation-triangle"></i></div>
+                <h4 data-en="CAUTIONS &amp; WARNING" data-ar="تحذيرات ومسببات الحساسية">CAUTIONS &amp; WARNING</h4>
+                <ul>
+                    <li>• <span data-en="Never add water to the chocolate and never place it directly over an open flame." data-ar="لا تضف الماء إلى الشوكولاتة مطلقاً، ولا تضعها على نار مباشرة.">Never add water to the chocolate  and never place it directly over an open flame.</span></li>
+                    <li>• <span data-en="Should be used with caution by those with cocoa allergies, diabetes, or soy allergies." data-ar="يجب استخدامه بحذر من قبل المصابين بحساسية الكاكاو، أو مرضى السكري، أو حساسية الصويا.">Should be used with caution by those with cocoa allergies, diabetes, or soy allergies.</span></li>
+                    <li>• <span data-en="This product may contain traces of nuts." data-ar="قد يحتوي هذا المنتج على آثار من المكسرات.">This product may contain traces of nuts.</span></li>
+                </ul>
+            </div>
+            <div>
+                <div class="note-icon"><i class="fas fa-snowflake"></i></div>
+                <h4 data-en="STORAGE" data-ar="التخزين">STORAGE</h4>
+                <p data-en="Keep in a cool &amp; dry place away from direct sun rays. Do not put in the refrigerator." data-ar="يُحفظ في مكان بارد وجاف بعيداً عن أشعة الشمس المباشرة. لا يُحفظ في الثلاجة.">Keep in a cool &amp; dry place away from direct sun rays. Do not put in the refrigerator.</p>
+            </div>
+            <div>
+                <div class="note-icon"><i class="fas fa-check"></i></div>
+                <h4 data-en="VALIDITY" data-ar="الصلاحية">VALIDITY</h4>
+                <p data-en="One year from the printed production date subject to compliance with storage conditions." data-ar="عام واحد من تاريخ الإنتاج المطبوع بشرط الالتزام بظروف التخزين.">One year from the printed production date subject to compliance with storage conditions.</p>
+            </div>
+        </div>
+    </section>
+   <hr>
+
+    <!-- ==================== FIND US AT ==================== -->
+    <div class="khat"><hr></div>
+
+    <section class="molto-findus">
+        <img src="Pictures/moltobella/Drop.png" alt="Location" class="molto-findus-icon molto-location-logo">
+        <h2 data-en="Find Us At" data-ar="تجدنا في">Find Us At</h2>
+        <p data-en="Your favorite treat, closer than you think" data-ar="حلواك المفضلة أقرب مما تتخيل">Your favorite treat, closer than you think</p>
+    </section>
+
+    <!-- Online partners -->
+    <div class="molto-partners-group">
+        <div class="molto-partners-row">
+            <div class="molto-cat-side">
+                <i class="fas fa-shopping-cart"></i>
+                <span data-en="Online" data-ar="أونلاين">Online</span>
+            </div>
+            <div class="molto-cat-divider"></div>
+            <div class="molto-partners-cards">
+                <div class="molto-partner-logo">
+                    <a href="https://www.talabat.com/ar/egypt" target="_blank">
+                    <img src="Pictures/FIND US AT/talabat.jpg" alt="Talabat Mart">
+                    </a>
+                </div>
+                <!-- <div class="molto-partner-logo">
+                    <a href="https://minutes.noon.com/egypt-en/" target="_blank">
+                    <img src="Pictures/FIND US AT/noon_minutes_coupon_code.png"  alt="Noon">
+                    </a>
+                </div> -->
+                <div class="molto-partner-logo">
+                    <a href="https://www.breadfast.com/?srsltid=AfmBOorof6xziJHU0VVEKVo_gqSy2roLaqUK8fyvuGu7OPEzh-Z11i5W" target="_blank">
+                    <img src="Pictures/FIND US AT/breadfast-scaled.jpg" alt="Breadfast">
+                    </a>
+                </div>
+                <div class="molto-partner-logo">
+                    <a href="https://goodsmartegypt.com/portal" target="_blank">
+                    <img src="Pictures/FIND US AT/goods mart.jpg" alt="Online Partner">
+                    </a>
+                </div>
+                <div class="molto-partner-logo">
+                    <a href="https://www.amazon.eg/s?k=moltobella&crid=1QRQIJAUO1E81&sprefix=moltobella%2Caps%2C164&ref=nb_sb_noss_1" target="_blank">
+                    <img src="Pictures/FIND US AT/amazon.jpeg" alt="Amazon">
+                    </a>
+                </div>
+                <div class="molto-partner-logo">
+                    <a href="https://www.rabbitmart.com/" target="_blank">
+                    <img src="Pictures/FIND US AT/Rabbit (1).jpeg" alt="Rabbit">
+                    </a>
+                </div>
+                <span class="molto-partner-more">+7</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Supermarkets partners -->
+    <div class="molto-partners-group">
+        <div class="molto-partners-row">
+            <div class="molto-cat-side">
+                <i class="fas fa-shopping-basket"></i>
+                <span data-en="Supermarkets" data-ar="سوبر ماركت">Supermarkets</span>
+            </div>
+            <div class="molto-cat-divider"></div>
+            <div class="molto-partners-cards molto-partners-cards--market">
+                <div class="molto-partner-logo molto-partner-logo--market">
+                    <a href="https://seoudisupermarket.com/en/select-store?srsltid=AfmBOop5pmStdjpzH4xTiovZcNsVesKaINKKsdZ-bmtN0LBR2vzvr3FA" target="_blank">
+                    <img src="Pictures/FIND US AT/seoudi.jpeg" alt="Seoudi">
+                    </a>
+                </div>
+                <div class="molto-partner-logo molto-partner-logo--market" >
+                    <a href="https://www.facebook.com/royalhousesupermarket/" target="_blank">
+                    <img src="Pictures/FIND US AT/royal house.png" alt="Royal House">
+                    </a>
+                </div>
+                <div class="molto-partner-logo molto-partner-logo--market" >
+                    <a href="https://www.oscarstores.com/" target="_blank">
+                    <img src="Pictures/FIND US AT/oscar_logo2.png" alt="Oscar">
+                    </a>
+                </div>
+                <div class="molto-partner-logo molto-partner-logo--market" >
+                    <a href="https://exception.com.eg/" target="_blank">
+                    <img src="Pictures/FIND US AT/exeption.jpeg" alt="Exception">
+                    </a>
+                </div>
+                <div class="molto-partner-logo molto-partner-logo--market" >
+                    <a href="https://www.facebook.com/Flamingohypermarket/" target="_blank">
+                    <img src="Pictures/FIND US AT/flamingo.jpg" alt="Flamingo">
+                    </a>
+                </div>
+                <div class="molto-partner-logo molto-partner-logo--market" >
+                    <img src="Pictures/FIND US AT/panda.jpeg" alt="Panda">
+                </div>
+                  <div class="molto-partner-logo molto-partner-logo--market">
+                    <img src="Pictures/FIND US AT/fat7ala.jpeg" alt="Fat7ala">
+                </div>
+                <div class="molto-partner-logo molto-partner-logo--market">
+                    <img src="Pictures/FIND US AT/elrayah.jpeg" alt="alrayah">
+                </div>
+                <div class="molto-partner-logo molto-partner-logo--market" >
+                    <img src="Pictures/FIND US AT/rou.jpeg" alt="ro maine">
+                </div>
+                <span class="molto-partner-more">+25</span>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+    
+     <script src="js/bootstrap.bundle.min.js"></script>
+     <script src="js/swicook.js?v=3"></script>
+</body>
+</html>

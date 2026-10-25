@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swifax Website</title>
+    <link rel="icon" type="image/png" href="Pictures/swifax.logo.png">
+    <link rel="apple-touch-icon" href="Pictures/swifax.logo.png">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css?v=8">
+
+    
+</head>
+<body>
+
+<!-- ==================== NAVBAR ==================== -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white main-navbar sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="#home">
+            <img src="Pictures/swifax.logo.png" alt="Swifax Logo">
+        </a>
+
+        <div class="d-flex align-items-center gap-3 ms-auto ms-lg-0 order-lg-last">
+            <div class="social-icons d-flex gap-3">
+                <!-- Facebook -->
+               <a href="https://www.facebook.com/share/19FSVRRRHD/" target="_blank">
+                           <i class="fab fa-facebook-f"></i>
+                 </a>
+
+                   <!-- Instagram -->
+                     <a href="https://www.instagram.com/swifax_chocolates?igsh=bHkxYjF3cWhtOTJw" target="_blank">
+                     <i class="fab fa-instagram"></i>
+                      </a>
+
+                    <!-- WhatsApp -->
+                     <a href="https://wa.me/201103366186" target="_blank">
+                     <i class="fab fa-whatsapp"></i>
+                    </a>
+                <!-- <a href="tel:201103366186"><i class="fas fa-phone"></i></a> -->
+                <a href="https://maps.app.goo.gl/VJZpeL46K47zv9J59?g_st=ic" target="_blank" rel="noopener noreferrer"><i class="fas fa-map-marker-alt"></i></a>
+            </div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+
+        <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+            <ul class="navbar-nav gap-3">
+                <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+
+                <li class="nav-item dropdown products-dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="productsDropdown"
+                        role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Brands
+                    </a>
+                    <ul class="dropdown-menu products-dropdown-menu" aria-labelledby="productsDropdown">
+                        <li><a class="dropdown-item" href="moltobella"><img src="Pictures/Untitled design (8).png" alt="Moltobella"></a></li>
+                        <li><a class="dropdown-item" href="swicook"><img src="Pictures/Untitled design (3).png" alt="Swi Cook"></a></li>
+                        <li><a class="dropdown-item" href="juna"><img src="Pictures/Untitled design (6) (1).png" alt="juna Spread"></a></li>
+                        <li><a class="dropdown-item" href="pralinee"><img src="Pictures/Untitled design (5).png" alt="pralline choc"></a></li>
+                        <li><a class="dropdown-item" href="vanvelden"><img src="Pictures/Untitled design (4).png" alt="Van Velden"></a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown new-dropdown ">
+                    <a class="nav-link dropdown-toggle" href="#" id="newDropdown"
+                        role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        New
+                    </a>
+                    <ul class="dropdown-menu new-dropdown-menu " aria-labelledby="newDropdown">
+                        <li class="new-dropdown-item">
+                            <a href="moltobella#offers" class="new-dropdown-link">
+                                <img src="Pictures/ivory.jpeg" alt="Moltobella Ivory" class="new-dropdown-logo">
+                                <img src="Pictures/moltobella/new.png" alt="New" class="new-badge-img">
+                            </a>
+                        </li>
+                        <li class="new-dropdown-item">
+                            <a href="juna" class="new-dropdown-link">
+                                <img src="Pictures/5.png" alt="Juna Spread" class="new-dropdown-logo">
+                                <img src="Pictures/moltobella/new.png" alt="New" class="new-badge-img">
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="nav-item"><a class="nav-link" href="Services">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="careers">Careers</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ==================== HERO ==================== -->
+<section id="home" class="hero-slider-section">
+    <div id="mainHeroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="3000">
+        <div class="carousel-indicators custom-indicators">
+            <button type="button" data-bs-target="#mainHeroCarousel" data-bs-slide-to="0" class="active" aria-current="true"></button>
+            <button type="button" data-bs-target="#mainHeroCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#mainHeroCarousel" data-bs-slide-to="2"></button>
+            <button type="button" data-bs-target="#mainHeroCarousel" data-bs-slide-to="3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active" style="background-image: url('Pictures/moltobella1.jpg');">
+                <div class="container-fluid p-0 h-100">
+                    <div class="row m-0 align-items-center min-vh-75 position-relative">
+                        <div class="col-xl-5 col-lg-6 header-content-wrapper animate-slide">
+                            <h1 class="hero-title">SWIFAX</h1>
+                            <h2 class="hero-subtitle">Quality Inside</h2>
+                            <hr class="title-divider">
+                            <h3 class="hero-desc">Chocolate For Everything and Everyone Since 1986</h3>
+                            <div class="d-flex flex-column gap-2 button-group">
+                                <a href="#about" class="btn btn-main-danger">Our Story <i class="fas fa-chevron-right ms-2"></i></a>
+                                <a href="#our-products" class="btn btn-main-outline">Our Brands <i class="fas fa-chevron-right ms-2"></i></a>
+                                <a href="#solutions-section" class="btn btn-main-outline">Our Chocolate Solutions <i class="fas fa-chevron-right ms-2"></i></a>
+                                <a href="#events" class="btn btn-main-events">Events Archive <i class="fas fa-chevron-right ms-2"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('Pictures/pralline2.jpg');">
+                <div class="container-fluid p-0 h-100">
+                    <div class="row m-0 align-items-center min-vh-75 position-relative">
+                        <div class="col-xl-5 col-lg-6 header-content-wrapper animate-slide">
+                            <h1 class="hero-title">SWIFAX</h1>
+                            <h2 class="hero-subtitle">Quality Inside</h2>
+                            <hr class="title-divider">
+                            <h3 class="hero-desc">Chocolate For Everything and Everyone Since 1986</h3>
+                            <div class="d-flex flex-column gap-2 button-group">
+                                <a href="#about" class="btn btn-main-danger">Our Story <i class="fas fa-chevron-right ms-2"></i></a>
+                                <a href="#our-products" class="btn btn-main-outline">Our Brands <i class="fas fa-chevron-right ms-2"></i></a>
+                                <a href="#solutions-section" class="btn btn-main-outline">Our Chocolate Solutions <i class="fas fa-chevron-right ms-2"></i></a>
+                                <a href="#events" class="btn btn-main-events">Events Archive <i class="fas fa-chevron-right ms-2"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('Pictures/swicook 1.png');">
+                <div class="container-fluid p-0 h-100">
+                    <div class="row m-0 align-items-center min-vh-75 position-relative">
+                        <div class="col-xl-5 col-lg-6 header-content-wrapper animate-slide">
+                            <h1 class="hero-title">SWIFAX</h1>
+                            <h2 class="hero-subtitle">Quality Inside</h2>
+                            <hr class="title-divider">
+                            <h3 class="hero-desc">Chocolate For Everything and Everyone Since 1986</h3>
+                            <div class="d-flex flex-column gap-2 button-group">
+                                <a href="#about" class="btn btn-main-danger">Our Story <i class="fas fa-chevron-right ms-2"></i></a>
+                                <a href="#our-products" class="btn btn-main-outline">Our Brands <i class="fas fa-chevron-right ms-2"></i></a>
+                                <a href="#solutions-section" class="btn btn-main-outline">Our Chocolate Solutions <i class="fas fa-chevron-right ms-2"></i></a>
+                                <a href="#events" class="btn btn-main-events">Events Archive <i class="fas fa-chevron-right ms-2"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('Pictures/Final Juna2.jpg');">
+                <div class="container-fluid p-0 h-100">
+                    <div class="row m-0 align-items-center min-vh-75 position-relative">
+                        <div class="col-xl-5 col-lg-6 header-content-wrapper animate-slide">
+                            <h1 class="hero-title">SWIFAX</h1>
+                            <h2 class="hero-subtitle">Quality Inside</h2>
+                            <hr class="title-divider">
+                            <h3 class="hero-desc">Chocolate For Everything and Everyone Since 1986</h3>
+                            <div class="d-flex flex-column gap-2 button-group">
+                                <a href="#about" class="btn btn-main-danger">Our Story <i class="fas fa-chevron-right ms-2"></i></a>
+                                <a href="#our-products" class="btn btn-main-outline">Our Brands <i class="fas fa-chevron-right ms-2"></i></a>
+                                <a href="#solutions-section" class="btn btn-main-outline">Our Chocolate Solutions <i class="fas fa-chevron-right ms-2"></i></a>
+                                <a href="#events" class="btn btn-main-events">Events Archive <i class="fas fa-chevron-right ms-2"></i></a>
+                            </div> <!-- button-group -->
+                        </div> <!-- col -->
+                    </div> <!-- row -->
+                </div> <!-- container-fluid -->
+            </div> <!-- carousel-item -->
+        </div> <!-- carousel-inner -->
+        <button class="carousel-control-prev custom-slider-btn" type="button" data-bs-target="#mainHeroCarousel" data-bs-slide="prev">
+            <span class="carousel-icon-box" aria-hidden="true"><i class="fas fa-chevron-left"></i></span>
+        </button>
+        <button class="carousel-control-next custom-slider-btn" type="button" data-bs-target="#mainHeroCarousel" data-bs-slide="next">
+            <span class="carousel-icon-box" aria-hidden="true"><i class="fas fa-chevron-right"></i></span>
+        </button>
+    </div> <!-- mainHeroCarousel -->
+</section>
+
+<!-- ==================== FEATURES ==================== -->
+<section class="features-section-premium">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-6 col-6">
+                <div class="premium-feature-card">
+                    <div class="p-icon-box"><i class="fas fa-leaf"></i></div>
+                    <div>
+                        <h5 class="p-feature-title">Premium Quality</h5>
+                        <p class="p-feature-text">Made with the finest ingredients.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-6">
+                <div class="premium-feature-card">
+                    <div class="p-icon-box"><i class="fas fa-heart"></i></div>
+                    <div>
+                        <h5 class="p-feature-title">Delicious Taste</h5>
+                        <p class="p-feature-text">Irresistible flavor in every bite.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-6">
+                <div class="premium-feature-card">
+                    <div class="p-icon-box"><i class="fas fa-shield-alt"></i></div>
+                    <div>
+                        <h5 class="p-feature-title">Trusted Brand</h5>
+                        <p class="p-feature-text">Quality you can trust, every time.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-6">
+                <div class="premium-feature-card">
+                    <div class="p-icon-box"><i class="fas fa-globe"></i></div>
+                    <div>
+                        <h5 class="p-feature-title">Made For Everyone</h5>
+                        <p class="p-feature-text">Perfect for families and every moment.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== ABOUT ==================== -->
+<section id="about" class="about-section">
+    <div class="container">
+        <div class="row align-items-start g-5">
+            <div class="col-lg-6">
+                <h2 class="about-main-title">ABOUT US</h2>
+                <div class="about-title-line">
+                    <i class="fas fa-snowflake about-icon-star"></i>
+                    <hr class="about-hr">
+                </div>
+                <div class="about-body-text">
+                    <p>In 1986, Swifax was founded by <strong class="about-founder-name">Eng. Sherif Hassan Abd El-Khalek</strong> with a passion for creating high-quality chocolate products.<br>
+                    From a small beginning to a trusted name across Egypt, our journey has always been driven by quality, innovation, and a commitment to bringing joy in every bite.</p>
+                    <p>Today, Swifax remains a family-owned business. We offer a diverse range of high-quality products, including Moltobella chocolate spread, Swicook cooking chocolate, and our versatile Juna Spread line, which features 10 distinct spread flavors.</p>
+                    <p>From luxurious pralines to rich chocolate spreads, every product reflects our dedication to taste, craftsmanship, and the happiness of our customers.</p>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="about-img-wrapper">
+                    <img src="Pictures/About Us/About Us.jpeg" alt="Swifax Founder" class="about-founder-img">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Timeline -->
+    <div class="container my-5 py-4 text-center">
+        <h2 class="timeline-title"><span>Our Journey</span></h2>
+        <div class="row g-4 justify-content-center position-relative mb-5">
+            <div class="timeline-line"></div>
+            <div class="col-6 col-sm-4 col-lg-2 position-relative timeline-item" style="z-index:2;">
+                <div class="timeline-icon"><i class="fas fa-building fa-lg"></i></div>
+                <div class="timeline-year">1986</div>
+                <div class="timeline-sub">Swifax Founded</div>
+                <p class="timeline-desc">The journey began with a passion for high-quality chocolate and a vision for excellence.</p>
+            </div>
+            <div class="col-6 col-sm-4 col-lg-2 position-relative timeline-item" style="z-index:2;">
+                <div class="timeline-icon"><i class="fas fa-gift fa-lg"></i></div>
+                <div class="timeline-year">1990</div>
+                <div class="timeline-sub">Launch of Praline Line</div>
+                <p class="timeline-desc">Introduced our "Praline" line with eight delicious flavors, crafted as premium gifts.</p>
+            </div>
+            <div class="col-6 col-sm-4 col-lg-2 position-relative timeline-item" style="z-index:2;">
+                <div class="timeline-icon"><i class="fa-solid fa-jar"></i></div>
+                <div class="timeline-year">2000</div>
+                <div class="timeline-sub">Chocolate Spreads</div>
+                <p class="timeline-desc">Expanded our product line with rich chocolate spreads in various flavors.</p>
+            </div>
+            <div class="col-6 col-sm-4 col-lg-2 position-relative timeline-item" style="z-index:2;">
+                <div class="timeline-icon"><i class="fas fa-box-open fa-lg"></i></div>
+                <div class="timeline-year">2010</div>
+                <div class="timeline-sub">Products Diversity</div>
+                <p class="timeline-desc">Offering a range of chocolate products for all culinary needs, spread chocolates with different flavors and Vegan options.</p>
+            </div>
+            <div class="col-6 col-sm-4 col-lg-2 position-relative timeline-item" style="z-index:2;">
+                <div class="timeline-icon"><i class="fas fa-boxes-stacked fa-lg"></i></div>
+                <div class="timeline-year">Today</div>
+                <div class="timeline-sub">Serving Quality</div>
+                <p class="timeline-desc">Serving cafés, bakeries, hotels, and families across Egypt with over 20 praline varieties and innovative products.</p>
+            </div>
+        </div>
+
+        <!-- Stats Banner -->
+        <div class="row text-white stats-banner align-items-center justify-content-around"
+             style="background-image: url('Pictures/Background.jpg.jpeg');">
+            <div class="col-12 col-md-3 stat-box">
+                <div class="stat-icon"><i class="far fa-calendar-alt"></i></div>
+                <div class="text-start">
+                    <div class="stat-number">40+</div>
+                    <div class="stat-text">Years Experience<br><span class="stat-subtext">Decades of passion and dedication.</span></div>
+                </div>
+            </div>
+            <div class="col-12 col-md-3 stat-box">
+                <div class="stat-icon"><i class="fas fa-cubes"></i></div>
+                <div class="text-start">
+                    <div class="stat-number">20</div>
+                    <div class="stat-text">Praline Flavors<br><span class="stat-subtext">Crafted to suit every occasion.</span></div>
+                </div>
+            </div>
+            <div class="col-12 col-md-3 stat-box">
+                <div class="stat-icon"><i class="fas fa-users"></i></div>
+                <div class="text-start">
+                    <div class="stat-number">1000+</div>
+                    <div class="stat-text">Happy Partners<br><span class="stat-subtext">Trusted by businesses nationwide.</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== PRODUCTS ==================== -->
+<section class="products-section" style="background-image: url('Pictures/Clean.jpg');">
+    <div id="our-products" class="products-header">
+        <h2>Our Brands</h2>
+        <div class="divider"><span class="divider-icon">&#10070;</span></div>
+        <p text-center>Discover the Swifax Range, where exceptional quality meets delicious taste in every product.</p>
+    </div>
+    <div class="slider-wrapper">
+        <button class="slider-arrow arrow-prev" id="prevBtn" aria-label="Previous">&#8592;</button>
+        <div class="slider-track" id="sliderTrack">
+            <div class="product-card" data-index="0">
+                <div class="badge-placeholder"></div>
+                <div class="product-img-wrap"><img src="Pictures/Praline.png" alt="Praline"></div>
+                <h3>Praline</h3>
+                <div class="card-divider"></div>
+                <a href="pralinee"><button class="btn-explore">Explore More</button></a>
+            </div>
+            <div class="product-card" data-index="1">
+                <div class="badge-most-loved"><span class="star">&#9733;</span> Most Loved</div>
+                <div class="product-img-wrap"><img src="Pictures/moltobella.png" alt="Moltobella"></div>
+                <h3>Moltobella</h3>
+                <div class="card-divider"></div>
+                <a href="moltobella"><button class="btn-explore">Explore More</button></a>
+            </div>
+            <div class="product-card" data-index="2">
+                <div class="badge-placeholder"></div>
+                <div class="product-img-wrap"><img src="Pictures/swicook.png" alt="Swicook"></div>
+                <h3>Swicook</h3>
+                <div class="card-divider"></div>
+                <a href="swicook"><button class="btn-explore">Explore More</button></a>
+            </div>
+        </div>
+        <button class="slider-arrow arrow-next" id="nextBtn" aria-label="Next">&#8594;</button>
+    </div>
+    <div class="slider-dots" id="dotsContainer"></div>
+</section>
+
+<!-- ==================== SOLUTIONS ==================== -->
+<section id="solutions-section" class="solutions-section">
+    <div class="solutions-header">
+        <h2>Our Chocolate Solutions</h2>
+        <p>We provide premium, versatile chocolate solutions to elevate the creations of industrial food factories, professional bakeries, and pastry chefs.</p>
+    </div>
+
+    <div id="solutions-section" class="solutions-columns">
+        <!-- SPREADS -->
+        <div class="solutions-col">
+            <h3 class="solutions-col-title">Spreads</h3>
+            <div class="solutions-items">
+                <a href="juna" class="solution-item">
+                    <img src="Pictures/5.png" alt="Juna Spread">
+                    <span class="solution-label">Spreads - Creams</span>
+                </a>
+                <a href="vanvelden" class="solution-item">
+                    <img src="Pictures/4.png" alt="Van Velden">
+                    <span class="solution-label">Spread Chocolate</span>
+                </a>
+            </div>
+        </div>
+
+        <div id="solutions-section" class="solutions-divider-vertical"></div>
+
+        <!-- COVERTURE -->
+        <div class="solutions-col">
+            <h3  class=" solutions-col-title">Coverture</h3>
+            <div class="solutions-items">
+                <a href="pralinee" class="solution-item">
+                    <img src="Pictures/3.png" alt="Swicook">
+                    <span style="margin-top: -40px;" class="solution-label">Praline</span>
+                </a>
+                <a href="coverture" class="solution-item">
+                    <img src="Pictures/coverture.png" alt="Raw Chocolate">
+                    <span class="solution-label">Raw Chocolate</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== EVENTS ==================== -->
+<section id="events" class="events-section">
+    <div class="container">
+        <div class="events-header">
+            <h2 class="events-main-title">EVENTS ARCHIVE</h2>
+            <p class="events-subtitle">Highlights from our participation in Egypt's leading exhibitions</p>
+            <!-- <div class="events-title-icon"><i class="fas fa-snowflake"></i></div> -->
+        </div>
+        <div class="events-timeline">
+            <div class="events-timeline-line"></div>
+
+            <!-- مفاتيح التنقل (من غير JavaScript) -->
+            <input type="radio" name="ev-pos" id="ev-0" class="ev-radio" checked>
+            <input type="radio" name="ev-pos" id="ev-1" class="ev-radio">
+            <input type="radio" name="ev-pos" id="ev-2" class="ev-radio">
+            <input type="radio" name="ev-pos" id="ev-3" class="ev-radio">
+
+            <div class="ev-wrap">
+                <div class="ev-viewport">
+                    <div class="ev-track">
+
+                        <!-- EVENT HACE 2026 -->
+                        <div class="ev-slide">
+                            <div class="event-year-wrapper">
+                                <div class="event-year-dot"></div>
+                                <div class="event-year-badge">2026</div>
+                            </div>
+                            <div class="event-card">
+                                <div class="event-card-img">
+                                    <div class="event-img-slider" data-current="0">
+                                        <div class="event-img-slide"><img src="Pictures/Events/events2.jpeg" alt="HACE 2026 - Photo 1"></div>
+                                        <div class="event-img-slide"><img src="Pictures/Events/events 1.jpeg" alt="HACE 2026 - Photo 2"></div>
+                                        <div class="event-img-slide"><img src="Pictures/Events/events3.jpeg" alt="HACE 2026 - Photo 3"></div>
+                                        <div class="event-img-slide"><img src="Pictures/Events/events4.jpeg" alt="HACE 2026 - Photo 4"></div>
+                                    </div>
+                                    <div class="event-img-dots">
+                                        <span class="event-img-dot active"></span>
+                                        <span class="event-img-dot"></span>
+                                        <span class="event-img-dot"></span>
+                                        <span class="event-img-dot"></span>
+                                    </div>
+                                </div>
+                                <div class="event-card-body">
+                                    <h3 class="event-card-title">HACE 2026</h3>
+                                    <div class="event-card-divider"></div>
+                                    <p class="event-card-desc">Marking our comeback to Egypt’s leading hospitality and foodservice trade show, Swifax Chocolates welcomed visitors to experience true confectionery craftsmanship at our booth. Guests enjoyed live chef demonstrations-featuring live chocolate creation and intricate chocolate sculptures, alongside exclusive tastings of our signature Juna Spread Line. Thank you to everyone who visited us to discover how our premium Egyptian chocolate solutions continue to set new standards for quality, flavor, and culinary creativity in the hospitality industry.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- EVENT CAFEX 2026 -->
+                        <div class="ev-slide">
+                            <div class="event-year-wrapper">
+                                <div class="event-year-dot"></div>
+                                <div class="event-year-badge">2026</div>
+                            </div>
+                            <div class="event-card">
+                                <div class="event-card-img">
+                                    <div class="event-img-slider" data-current="0">
+                                        <div class="event-img-slide"><img src="Pictures/Events/12026.jpeg" alt="Cafex 2026 - Photo 1"></div>
+                                        <div class="event-img-slide"><img src="Pictures/Events/2.2026.jpeg" alt="Cafex 2026 - Photo 2"></div>
+                                        <div class="event-img-slide"><img src="Pictures/Events/32026.jpeg" alt="Cafex 2026 - Photo 3"></div>
+                                    </div>
+                                    <div class="event-img-dots">
+                                        <span class="event-img-dot active"></span>
+                                        <span class="event-img-dot"></span>
+                                        <span class="event-img-dot"></span>
+                                    </div>
+                                </div>
+                                <div class="event-card-body">
+                                    <h3 class="event-card-title">Caféx 2026</h3>
+                                    <div class="event-card-divider"></div>
+                                    <p class="event-card-desc">At Cafex 2026, Swifax revealed an exciting lineup of new products and elevated the experience to the next level. Launched Moltobella Ivory, a smooth and creamy new hazelnut and milk spread. Introduced Juna Spread line with 10 different types perfect for all pastry fillings. Showcased a luxury collection of 20 unique chocolate praline flavors. Continued our strong partnership with Wafflicious, proving we are the top choice for Egypt's favorite dessert brands.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- EVENT 2023 -->
+                        <div class="ev-slide">
+                            <div class="event-year-wrapper">
+                                <div class="event-year-dot"></div>
+                                <div class="event-year-badge">2023</div>
+                            </div>
+                            <div class="event-card">
+                                <div class="event-card-img">
+                                    <div class="event-img-slider" data-current="0">
+                                        <div class="event-img-slide"><img src="Pictures/Events/cafex 2023.jpeg" alt="Cafex 2023 - Photo 1"></div>
+                                        <div class="event-img-slide"><img src="Pictures/Events/2.2023.jpeg" alt="Cafex 2023 - Photo 2"></div>
+                                        <div class="event-img-slide"><img src="Pictures/Events/3.2023.jpeg" alt="Cafex 2023 - Photo 3"></div>
+                                    </div>
+                                    <div class="event-img-dots">
+                                        <span class="event-img-dot active"></span>
+                                        <span class="event-img-dot"></span>
+                                        <span class="event-img-dot"></span>
+                                    </div>
+                                </div>
+                                <div class="event-card-body">
+                                    <h3 class="event-card-title">Caféx 2023</h3>
+                                    <div class="event-card-divider"></div>
+                                    <p class="event-card-desc">At Cafex 2023, Swifax stood out by launching OIO, a new line made with 100% real chocolate instead of compound chocolate. Delivers a much richer taste and higher quality for bakers and cafés. Collaborated with Wafflicious, using our premium Moltobella spread on their delicious waffles. A huge step forward in proving that Swifax is the ultimate home for real, high-quality chocolate.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- EVENT 2021 -->
+                        <div class="ev-slide">
+                            <div class="event-year-wrapper">
+                                <div class="event-year-dot event-year-dot-last"></div>
+                                <div class="event-year-badge">2021</div>
+                            </div>
+                            <div class="event-card">
+                                <div class="event-card-img">
+                                    <div class="event-img-slider" data-current="0">
+                                        <div class="event-img-slide"><img src="Pictures/Events/cafex 2021.jpeg" alt="Cafex 2021 - Photo 1"></div>
+                                        <div class="event-img-slide"><img src="Pictures/Events/2.2021.jpeg" alt="Cafex 2021 - Photo 2"></div>
+                                        <div class="event-img-slide"><img src="Pictures/Events/3.2021.jpeg" alt="Cafex 2021 - Photo 3"></div>
+                                    </div>
+                                    <div class="event-img-dots">
+                                        <span class="event-img-dot active"></span>
+                                        <span class="event-img-dot"></span>
+                                        <span class="event-img-dot"></span>
+                                    </div>
+                                </div>
+                                <div class="event-card-body">
+                                    <h3 class="event-card-title">Caféx 2021</h3>
+                                    <div class="event-card-divider"></div>
+                                    <p class="event-card-desc">At Cafex 2021, we reached a big milestone by participating in the Cafex Expo, Egypt's top trade show for the café and restaurant industry. Showcased our wide range of chocolate products from Moltobella spreads to Swicook baking chocolates. Connected directly with pastry chefs, business owners, and industry experts. This successful event established us as the go-to partner for both business and retail chocolate needs in Egypt.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- الأسهم -->
+                <label for="ev-0" class="ev-arrow ev-prev ev-prev-0" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></label>
+                <label for="ev-1" class="ev-arrow ev-prev ev-prev-1" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></label>
+                <label for="ev-2" class="ev-arrow ev-prev ev-prev-2" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></label>
+                <label for="ev-1" class="ev-arrow ev-next ev-next-1" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></label>
+                <label for="ev-2" class="ev-arrow ev-next ev-next-2" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></label>
+                <label for="ev-3" class="ev-arrow ev-next ev-next-3" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></label>
+
+                <!-- النقط اللي تحت -->
+                <div class="ev-dots">
+                    <label for="ev-0" class="ev-dot ev-dot-0" aria-label="Go to 1"></label>
+                    <label for="ev-1" class="ev-dot ev-dot-1" aria-label="Go to 2"></label>
+                    <label for="ev-2" class="ev-dot ev-dot-2" aria-label="Go to 3"></label>
+                    <label for="ev-3" class="ev-dot ev-dot-3" aria-label="Go to 4"></label>
+                </div>
+            </div>
+        </div>
+        <div class="ticker-bar">
+    <div class="ticker-track">
+        <div class="ticker-group">
+            <!-- <span class="ticker-item">HACE- Hotel Expo. Cairo: Oct 19-21</span><span class="ticker-dot">✦</span> -->
+            <span class="ticker-item">Africa Food Show Morocco: Nov 17-19</span><span class="ticker-dot">✦</span>
+            <span class="ticker-item">Food Africa Egypt: Dec 7-10</span><span class="ticker-dot">✦</span>
+            <span class="ticker-item">COMING SOON</span><span class="ticker-dot">✦</span>
+        </div>
+        <!-- نسخة مكررة عشان اللفة تبقى مستمرة من غير فراغ -->
+        <div class="ticker-group" aria-hidden="true">
+              <!-- <span class="ticker-item">HACE- Hotel Expo. Cairo: Oct 19-21</span><span class="ticker-dot">✦</span> -->
+            <span class="ticker-item">Africa Food Show Morocco: Nov 17-19</span><span class="ticker-dot">✦</span>
+            <span class="ticker-item">Food Africa Egypt: Dec 7-10</span><span class="ticker-dot">✦</span>
+            <span class="ticker-item">COMING SOON</span><span class="ticker-dot">✦</span>
+        </div>
+    </div>
+</div>
+<div class="venue-buttons">
+    <!-- <a href="https://www.instagram.com/hace.hotel.expo?stkn=MTI3NDgybDFndm1pYQ==" class="venue-btn">
+        <span class="venue-icon" aria-hidden="true">✦</span>
+        <span class="venue-label">Hace Hotel Expo</span>
+        <svg class="venue-arrow" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg> -->
+    </a>
+
+    <a href="https://afsmorocco.com/" class="venue-btn">
+        <span class="venue-icon" aria-hidden="true">✦</span>
+        <span class="venue-label">Africa Food Show</span>
+        <svg class="venue-arrow" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </a>
+
+    <a href="https://foodafrica-expo.com/" class="venue-btn">
+        <span class="venue-icon" aria-hidden="true">✦</span>
+        <span class="venue-label">Food Africa</span>
+        <svg class="venue-arrow" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </a>
+</div>
+    </div>
+</section>
+
+<!-- ==================== CERTIFICATIONS ==================== -->
+<section id="certifications" class="certifications-section">
+    <div class="container">
+        <div class="certifications-header">
+            <div class="certifications-title-wrapper">
+                <hr class="certifications-line">
+                <h2 class="certifications-main-title">OUR CERTIFICATIONS</h2>
+                <hr class="certifications-line">
+            </div>
+            <p class="certifications-subtitle">Quality & Safety Standards</p>
+        </div>
+        <div class="certifications-box">
+            <div class="certifications-logos">
+                <div class="cert-item"><img src="Pictures/uks.png" alt="UKS Egypt ISO Certifications"></div>
+                <div class="cert-divider"></div>
+                <div class="cert-item"><img src="Pictures/egac.png" alt="EGAC Accredited"></div>
+                <div class="cert-divider"></div>
+                <div class="cert-item"><img src="Pictures/iaf.png" alt="IAF Member"></div>
+            </div>
+            <p class="certifications-description">
+    At Swifax Chocolates, our commitment to quality and safety is backed by internationally recognized standards. We are certified by <strong>UKS Egypt ISO Certifications</strong>, accredited by the <strong>Egyptian Accreditation Council (EGAC)</strong> for Food Safety Management Systems (FSMS Certification CAB # 012415), and recognized as a member of the <strong>International Accreditation Forum (IAF)</strong> Multilateral Recognition Arrangement. These credentials reflect our rigorous adherence to global quality control and food safety protocols across our entire manufacturing and product portfolio.
+</p>
+        </div>
+        
+    </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="footer-section">
+    <div class="container">
+        <div class="row g-4 align-items-start justify-content-between">
+            <div class="col-lg-3 col-md-6 col-12 text-center text-md-start">
+                <img src="Pictures/swifax.logo.png" alt="Swifax Logo" class="footer-logo">
+            </div>
+            <div class="col-lg-2 col-md-6 col-6">
+                <h5 class="footer-title">COMPANY</h5>
+                <ul class="footer-links">
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#our-products">Products</a></li>
+                    <li><a href="#events">Events</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-3 col-md-6 col-6">
+                <h5 class="footer-title">CONTACT</h5>
+                <ul class="footer-links">
+                    <li><a href="mailto:info@swifax.com">info@swifax.com</a></li>
+                    <li><a href="tel:+201103366186">+20 110 33366186</a></li>
+                    <li><a href="tel:+20554498402">+20 554498402</a></li>
+                </ul>
+                <div class="footer-socials"></div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12">
+                <h5 class="footer-title">ADDRESS</h5>
+                <p class="footer-address">
+                    Oruba St.- 2nd Industrial zone B2,<br>
+                    10th of Ramadan city – El sharkia<br>
+                    Arab Republic of Egypt<br>
+                    P.O.Box 111 / Area code : 44637
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="footer-copyright">
+        <p>© 2026 Swifax. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/omar.js?v=2"></script>
+</body>
+</html>
