@@ -234,6 +234,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const dots   = cardImg.querySelectorAll('.event-img-dot');
         if (slides.length <= 1) return;
 
+        slider.classList.add('js-ready');
         let current    = 0;
         let autoTimer  = null;
 
@@ -251,7 +252,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         function goToSlide(n) {
             current = ((n % slides.length) + slides.length) % slides.length;
-            slider.style.transform = `translateX(-${current * 100}%)`;
+            slides.forEach((sl, i) => sl.classList.toggle('is-active', i === current));
             dots.forEach((d, i) => d.classList.toggle('active', i === current));
         }
 
