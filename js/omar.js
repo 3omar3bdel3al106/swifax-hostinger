@@ -452,7 +452,9 @@ document.addEventListener('DOMContentLoaded', () => {
     /* ══════════════════════════════════════════════════════
        12. EVENT CARDS — subtle 3D tilt on mouse move
        ══════════════════════════════════════════════════════ */
-    document.querySelectorAll('.event-card').forEach(card => {
+    /* الميلان على اللابتوب بس (اللي عنده ماوس) — على الموبايل بيبوّظ الصور في Safari */
+    const canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    if (canHover) document.querySelectorAll('.event-card').forEach(card => {
         card.addEventListener('mouseenter', () => {
             card.style.transition = 'transform 0.1s ease, box-shadow 0.4s ease';
         });
