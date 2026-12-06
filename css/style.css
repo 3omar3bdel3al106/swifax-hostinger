@@ -1067,5 +1067,28 @@ html, body { overflow-x: hidden; }
 .event-img-dots { background: rgba(61,31,10,0.35); padding: 4px 8px; border-radius: 10px; }
 @media (max-width: 767.98px) {
     .event-card-img { height: 280px; }
-    .ev-arrow { top: 203px; }
+    /* الموبايل: أسهم الكروت تحت جنب النقط عشان متتلخبطش مع أسهم الصور */
+    .ev-arrow { top: auto !important; bottom: 18px; transform: none; width: 38px; height: 38px; }
+    .ev-arrow:hover { transform: scale(1.08); }
+    .ev-prev { left: 8px !important; }
+    .ev-next { right: 8px !important; }
+    .ev-dots { min-height: 38px; align-items: center; }
+}
+
+/* =====================================================
+   تصليح الصور على الآيفون (Safari)
+   ===================================================== */
+.event-card { transform-style: flat !important; perspective: none !important; }
+.event-card-img {
+    -webkit-mask-image: -webkit-radial-gradient(white, black);
+    isolation: isolate;
+    transform: translateZ(0);
+}
+.event-img-slider { -webkit-backface-visibility: hidden; backface-visibility: hidden; }
+.event-img-slide img { max-width: 100%; }
+/* على الموبايل والتابلت (لمس): من غير ميلان ولا زووم */
+@media (hover: none) {
+    .event-card, .event-card:hover { transform: none !important; opacity: 1 !important; }
+    .event-card:hover .event-img-slide img { transform: none !important; }
+    .event-img-prev, .event-img-next { opacity: 0.85; }
 }
