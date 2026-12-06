@@ -5,14 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title data-ar="الوظائف | Swifax">Careers | Swifax</title>
     <link rel="icon" type="image/png" href="Pictures/swifax.logo.png">
-    <link rel="apple-touch-icon" href="Pictures/swifax.logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/all.min.css">
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css?v=8">
-    <link rel="stylesheet" href="css/careers.css?v=4">
+    <link rel="stylesheet" href="css/careers.css?v=3">
 </head>
 <body>
 
@@ -26,7 +25,7 @@
 <!-- =================== NAVBAR =================== -->
 <nav dir="ltr" class="navbar navbar-expand-lg navbar-light bg-white main-navbar sticky-top">
     <div class="container">
-        <a class="navbar-brand" href="/">
+        <a class="navbar-brand" href="index.html">
             <img src="Pictures/swifax.logo.png" alt="Swifax Logo">
         </a>
 
@@ -62,18 +61,18 @@
 
         <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
             <ul class="navbar-nav gap-3">
-                <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
-                <li class="nav-item"><a class="nav-link" href="/#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
 
                 <li class="nav-item dropdown products-dropdown">
                     <a class="nav-link dropdown-toggle" href="#" id="productsDropdown"
                         role="button" data-bs-toggle="dropdown" aria-expanded="false">Brands</a>
                     <ul class="dropdown-menu products-dropdown-menu" aria-labelledby="productsDropdown">
-                        <li><a class="dropdown-item" href="moltobella"><img src="Pictures/Untitled design (8).png" alt="Moltobella"></a></li>
-                        <li><a class="dropdown-item" href="swicook"><img src="Pictures/Untitled design (3).png" alt="Swi Cook"></a></li>
-                        <li><a class="dropdown-item" href="juna"><img src="Pictures/Untitled design (6) (1).png" alt="juna Spread"></a></li>
-                        <li><a class="dropdown-item" href="pralinee"><img src="Pictures/Untitled design (5).png" alt="pralline choc"></a></li>
-                        <li><a class="dropdown-item" href="vanvelden"><img src="Pictures/Untitled design (4).png" alt="Van Velden"></a></li>
+                        <li><a class="dropdown-item" href="moltobella.html"><img src="Pictures/Untitled design (8).png" alt="Moltobella"></a></li>
+                        <li><a class="dropdown-item" href="swicook.html"><img src="Pictures/Untitled design (3).png" alt="Swi Cook"></a></li>
+                        <li><a class="dropdown-item" href="juna.html"><img src="Pictures/Untitled design (6) (1).png" alt="juna Spread"></a></li>
+                        <li><a class="dropdown-item" href="pralinee.html"><img src="Pictures/Untitled design (5).png" alt="pralline choc"></a></li>
+                        <li><a class="dropdown-item" href="vanvelden.html"><img src="Pictures/Untitled design (4).png" alt="Van Velden"></a></li>
                     </ul>
                 </li>
 
@@ -82,13 +81,13 @@
                         role="button" data-bs-toggle="dropdown" aria-expanded="false">New</a>
                     <ul class="dropdown-menu new-dropdown-menu" aria-labelledby="newDropdown">
                         <li class="new-dropdown-item">
-                            <a href="moltobella#offers" class="new-dropdown-link">
+                            <a href="moltobella.html#offers" class="new-dropdown-link">
                                 <img src="Pictures/ivory.jpeg" alt="Moltobella Ivory" class="new-dropdown-logo">
                                 <img src="Pictures/moltobella/new.png" alt="New" class="new-badge-img">
                             </a>
                         </li>
                         <li class="new-dropdown-item">
-                            <a href="juna" class="new-dropdown-link">
+                            <a href="juna.html" class="new-dropdown-link">
                                 <img src="Pictures/5.png" alt="Juna Spread" class="new-dropdown-logo">
                                 <img src="Pictures/moltobella/new.png" alt="New" class="new-badge-img">
                             </a>
@@ -96,8 +95,8 @@
                     </ul>
                 </li>
 
-                <li class="nav-item"><a class="nav-link" href="Services">Services</a></li>
-                <li class="nav-item"><a class="nav-link active" href="careers">Careers</a></li>
+                <li class="nav-item"><a class="nav-link" href="Services.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link active" href="careers.html">Careers</a></li>
             </ul>
         </div>
     </div>
@@ -112,7 +111,7 @@
     <div class="container position-relative text-center">
         <h1 class="careers-hero-title" data-ar="الوظائف">Careers</h1>
         <nav class="careers-breadcrumb">
-            <a href="/" data-ar="الرئيسية">Home</a>
+            <a href="index.html" data-ar="الرئيسية">Home</a>
             <i class="fas fa-chevron-right"></i>
             <span data-ar="الوظائف">Careers</span>
         </nav>
@@ -137,8 +136,8 @@
         <div id="errorAlert" class="careers-success careers-error d-none">
             <i class="fas fa-circle-exclamation"></i>
             <div>
-                <strong data-ar="لم يتم إرسال الطلب">Your application wasn't sent</strong>
-                <p data-ar="حدثت مشكلة أثناء الإرسال. تأكد من البيانات وأن الـ CV بصيغة PDF أو DOC أو DOCX وأقل من 5 ميجا، ثم حاول مرة أخرى.">Something went wrong. Please check your details and make sure your CV is a PDF, DOC or DOCX under 5MB, then try again.</p>
+                <strong data-ar="لم يتم إرسال الطلب">Application not sent</strong>
+                <p data-ar="حدثت مشكلة أثناء الإرسال. من فضلك حاول مرة أخرى بعد قليل.">Something went wrong while sending. Please try again in a moment.</p>
             </div>
             <button type="button" class="careers-success-close" aria-label="Close">&times;</button>
         </div>
@@ -146,7 +145,7 @@
         <div class="careers-heading text-center">
             <span class="careers-badge" data-ar="الوظائف المتاحة">Vacancies / Careers</span>
             <h2 data-ar-html="انضم <span>لفريقنا!</span>">Join <span>Our Team!</span></h2>
-            <p data-ar="نصنع في سويفاكس شوكولاتة فاخرة للمطاعم والكافيهات والفنادق ومصانع الأغذية. إذا كنت تحب الجودة وترغب في النمو مع فريق شغوف، يسعدنا أن نتعرف عليك.">At Swifax we craft premium chocolate for restaurants, cafés, hotels and food factories. If you love quality and want to grow with a passionate team, we'd love to hear from you.</p>
+            <p data-ar="نصنع في Swifax شوكولاتة فاخرة للمطاعم والكافيهات والفنادق ومصانع الأغذية. إذا كنت تحب الجودة وترغب في النمو مع فريق شغوف، يسعدنا أن نتعرف عليك.">At Swifax we craft premium chocolate for restaurants, cafés, hotels and food factories. If you love quality and want to grow with a passionate team, we'd love to hear from you.</p>
         </div>
 
         <div class="row g-4">
@@ -218,13 +217,17 @@
                 <div class="apply-card" id="applyCard">
                     <div class="apply-card-header" data-ar="انضم لفريقنا">Join Our Team</div>
 
-                    <form id="careersForm" novalidate>
+                    <!-- 👇 حط لينك Google Apps Script هنا (بيخلص بـ /exec) -->
+                    <form id="careersForm"
+                          action="PASTE_GOOGLE_SCRIPT_URL_HERE"
+                          method="POST"
+                          novalidate>
 
-                        <!-- فخ للروبوتات (مخفي) -->
-                        <input type="text" name="_honey" class="d-none" tabindex="-1" autocomplete="off">
+                        <!-- خانة مخفية ضد البوتات (متمسحهاش) -->
+                        <input type="text" name="website" class="d-none" tabindex="-1" autocomplete="off">
 
                         <div class="field">
-                            <input type="text" name="Full Name" id="fullName" placeholder="Your Name *" data-ar-placeholder="الاسم بالكامل *" required>
+                            <input type="text" name="full_name" id="fullName" placeholder="Your Name *" data-ar-placeholder="الاسم بالكامل *" required>
                             <small class="error-msg" data-ar="من فضلك اكتب اسمك">Please enter your name</small>
                         </div>
 
@@ -234,13 +237,13 @@
                         </div>
 
                         <div class="field">
-                            <input type="tel" name="Phone" id="phone" placeholder="Phone Number *" data-ar-placeholder="رقم الموبايل *" required>
+                            <input type="tel" name="phone" id="phone" placeholder="Phone Number *" data-ar-placeholder="رقم الموبايل *" required>
                             <small class="error-msg" data-ar="من فضلك اكتب رقم الموبايل">Please enter your phone number</small>
                         </div>
 
                         <div class="field">
                             <!-- الـ value بالإنجليزي عشان يوصل ثابت في الإيميل، والنص اللي بيظهر بيتترجم -->
-                            <select name="Position" id="position" required>
+                            <select name="position" id="position" required>
                                 <option value="" selected disabled data-ar="اختر الوظيفة *">Select Position *</option>
                                 <option value="Sales Representative" data-ar="مندوب مبيعات">Sales Representative</option>
                                 <option value="Showroom Supervisor" data-ar="مشرف معرض">Showroom Supervisor</option>
@@ -252,7 +255,7 @@
                         </div>
 
                         <div class="field">
-                            <textarea name="Message" id="message" rows="4" placeholder="Tell us about yourself..." data-ar-placeholder="اكتب نبذة عنك..."></textarea>
+                            <textarea name="message" id="message" rows="4" placeholder="Tell us about yourself..." data-ar-placeholder="اكتب نبذة عنك..."></textarea>
                         </div>
 
                         <div class="field">
@@ -261,7 +264,7 @@
                                 <span id="cvLabel" data-ar="ارفع السيرة الذاتية (CV) *">Upload your CV *</span>
                                 <small data-ar="PDF أو DOC أو DOCX — بحد أقصى 5 ميجا">PDF, DOC, DOCX — max 5MB</small>
                             </label>
-                            <input type="file" name="attachment" id="cvFile" accept=".pdf,.doc,.docx" required hidden>
+                            <input type="file" name="cv" id="cvFile" accept=".pdf,.doc,.docx" required hidden>
                             <small class="error-msg" id="cvError"
                                    data-ar="من فضلك ارفع السيرة الذاتية"
                                    data-en-type="Only PDF, DOC or DOCX files are allowed"
@@ -292,6 +295,6 @@
 </button>
 
 <script src="js/bootstrap.bundle.min.js"></script>
-<script src="js/careers.js?v=5"></script>
+<script src="js/careers.js?v=7"></script>
 </body>
 </html>

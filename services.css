@@ -1,0 +1,1004 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,600&family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fdf6ef;
+    color: #2c1a0e;
+    overflow-x: hidden;
+    margin: 26px;
+}
+.main-navbar {
+    padding: 10px 0;
+    border-bottom: 1px solid #f2f2f2;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+    transition: box-shadow 0.3s ease, transform 0.38s cubic-bezier(0.4,0,0.2,1);
+    background-image: linear-gradient(180deg, #ffffff 0%, #fdf8f1 100%);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+.main-navbar.scrolled { box-shadow: 0 4px 25px rgba(0,0,0,0.1); }
+.main-navbar::after {
+    content: ''; position: absolute; bottom: -1px; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg, transparent, #d4af37 20%, #b02a26 50%, #d4af37 80%, transparent);
+    background-size: 200% 100%;
+    animation: shimmerMove 6s linear infinite;
+}
+
+.main-navbar .navbar-brand img { height: 42px; width: auto; object-fit: contain; }
+.main-navbar .navbar-brand { transition: opacity 0.2s ease; }
+.main-navbar .navbar-brand:hover { opacity: 0.85; }
+
+.main-navbar .nav-link {
+    color: #2b2b2b !important; font-weight: 600; text-transform: uppercase;
+    font-size: 0.85rem; letter-spacing: 0.8px; padding: 8px 0 !important;
+    display: inline-flex; align-items: center; gap: 4px;
+    transition: color 0.2s ease; white-space: nowrap;
+}
+.main-navbar .nav-link:hover,
+.main-navbar .nav-link.active { color: #b02a26 !important; }
+.main-navbar .nav-link::after { display: none !important; }
+
+.main-navbar .navbar-toggler {
+    border: 1.5px solid #ecdccb !important; border-radius: 8px;
+    padding: 7px 10px !important; flex-shrink: 0;
+}
+.main-navbar .navbar-toggler:focus { box-shadow: none !important; }
+.main-navbar .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba%2874,44,17,0.85%29' stroke-width='2.4' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E") !important;
+    width: 22px; height: 22px;
+}
+.main-navbar .social-icons a {
+    color: #555; font-size: 1rem;
+    transition: color 0.2s ease, transform 0.2s ease; display: inline-block;
+}
+.main-navbar .social-icons a:hover { color: #b02a26; transform: translateY(-2px); }
+
+/* ── Dropdown toggle arrows ── */
+.products-dropdown .nav-link.dropdown-toggle,
+.new-dropdown .nav-link.dropdown-toggle { display: inline-flex; align-items: center; gap: 6px; }
+.products-dropdown .nav-link.dropdown-toggle::before,
+.new-dropdown .nav-link.dropdown-toggle::before {
+    content: '▾'; font-size: 0.85rem; line-height: 1; transition: transform 0.25s ease;
+}
+.products-dropdown.show .nav-link.dropdown-toggle::before,
+.new-dropdown.show .nav-link.dropdown-toggle::before { transform: rotate(180deg); }
+
+/* ── BRANDS dropdown ── */
+.products-dropdown-menu {
+    border: none; border-radius: 14px; padding: 4px 0;
+    margin-top: 12px !important; min-width: 220px; max-width: 220px;
+    background-color: #fff;
+    box-shadow: 0 16px 45px rgba(44,26,14,0.18), 0 0 0 1px rgba(44,26,14,0.06);
+    overflow: hidden; animation: fadeDownMenu 0.22s cubic-bezier(0.22,1,0.36,1);
+}
+.products-dropdown-menu li { border-bottom: 1px solid #f3ebe1; }
+.products-dropdown-menu li:last-child { border-bottom: none; }
+.products-dropdown-menu .dropdown-item {
+    padding: 1px 10px; display: flex; align-items: center; justify-content: center;
+    transition: background-color 0.2s ease;
+}
+.products-dropdown-menu .dropdown-item:hover,
+.products-dropdown-menu .dropdown-item:focus { background-color: #fdf6ee; }
+.products-dropdown-menu .dropdown-item img {
+    max-height: var(--logo-h, 52px); max-width: var(--logo-w, 160px);
+    width: auto; height: auto; object-fit: contain; display: block;
+    mix-blend-mode: multiply;
+    transition: transform 0.25s ease;
+}
+.products-dropdown-menu .dropdown-item:hover img { transform: scale(1.05); }
+
+@media (min-width: 992px) {
+    .products-dropdown-menu { left: 50%; margin-left: -110px; margin-top: 12px; }
+    .products-dropdown:hover .products-dropdown-menu {
+        display: block; animation: fadeDownMenu 0.22s cubic-bezier(0.22,1,0.36,1);
+    }
+}
+
+/* ── NEW dropdown ── */
+.new-dropdown-menu {
+    border: none; border-radius: 14px; padding: 6px 0;
+    margin-top: 14px !important; min-width: 360px; background-color: #fff;
+    box-shadow: 0 16px 45px rgba(44,26,14,0.18), 0 0 0 1px rgba(44,26,14,0.05);
+    overflow: hidden; list-style: none;
+    animation: fadeDownMenu 0.22s cubic-bezier(0.22,1,0.36,1);
+}
+.new-dropdown-item { border-bottom: 1px solid #f5ede4; }
+.new-dropdown-item:last-child { border-bottom: none; }
+.new-dropdown-link {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 18px; padding: 16px 28px; text-decoration: none; transition: background-color 0.2s ease;
+}
+.new-dropdown-link:hover { background-color: #fdf6ee; }
+.new-dropdown-logo { max-height: 38px; max-width: 170px; object-fit: contain; flex-shrink: 0; }
+.new-badge-img     { width: 60px; height: auto; object-fit: contain; flex-shrink: 0; }
+
+@media (min-width: 992px) {
+    .new-dropdown-menu { left: 50%; margin-left: -180px; margin-top: 14px; }
+    .new-dropdown:hover .new-dropdown-menu {
+        display: block; animation: fadeDownMenu 0.22s cubic-bezier(0.22,1,0.36,1);
+    }
+}
+
+/* ── Responsive ── */
+@media (max-width: 991.98px) {
+    .main-navbar .container {
+        display: flex; flex-wrap: wrap; align-items: center;
+        justify-content: space-between; padding: 0 clamp(10px, 3vw, 14px); gap: 0;
+    }
+    .main-navbar .navbar-brand { flex: 0 0 auto; order: 1; margin: 0; }
+    .main-navbar .navbar-brand img { height: clamp(34px, 8vw, 38px); }
+    .main-navbar .d-flex.align-items-center {
+        flex: 0 0 auto; order: 2; margin-inline-start: auto !important;
+        display: flex; align-items: center; gap: 8px !important;
+    }
+    .main-navbar .social-icons { display: flex; gap: 6px !important; }
+    .main-navbar .social-icons a {
+        width: 34px; height: 34px; display: inline-flex; align-items: center;
+        justify-content: center; border-radius: 50%; background: rgba(74,44,17,0.07);
+        color: #555; font-size: 0.9rem; transition: background 0.2s ease, color 0.2s ease;
+        text-decoration: none;
+    }
+    .main-navbar .social-icons a:hover { background: rgba(176,42,38,0.1); color: #b02a26; }
+    .main-navbar .navbar-toggler { padding: 6px 9px !important; flex-shrink: 0; }
+    .main-navbar .navbar-collapse {
+        order: 3; flex: 0 0 100%; width: 100%; overflow: visible;
+        background: linear-gradient(160deg, #ffffff 0%, #fdf8f2 100%);
+        border-radius: 16px; margin-top: 10px; margin-bottom: 4px;
+        border: 1px solid #ede3d8;
+        box-shadow: 0 16px 40px rgba(44,26,14,0.12), 0 0 0 1px rgba(236,220,203,0.6);
+        padding: 4px 12px 14px;
+    }
+    .main-navbar .navbar-nav {
+        flex-direction: column; align-items: stretch; gap: 0; width: 100%; padding: 0; margin: 0;
+    }
+    .main-navbar .nav-item { width: 100%; }
+    .main-navbar .nav-link {
+        display: flex; align-items: center; justify-content: center; gap: 6px;
+        font-size: 0.8rem !important; font-weight: 700; letter-spacing: 1.2px;
+        padding: 13px 8px !important; width: 100%; border-radius: 0;
+        border-bottom: 1px solid rgba(237,219,203,0.8); color: #3d1f0a !important;
+        white-space: nowrap; transition: color 0.2s ease, background 0.2s ease, border-radius 0.2s ease;
+    }
+    .main-navbar .nav-link:hover,
+    .main-navbar .nav-link.active { color: #b02a26 !important; background: rgba(176,42,38,0.04); border-radius: 10px; }
+    .main-navbar .nav-item:last-child > .nav-link { border-bottom: none; }
+    .products-dropdown-menu, .new-dropdown-menu {
+        position: static !important; float: none !important; inset: auto !important;
+        margin: 0 0 8px !important; transform: none !important; width: 100% !important;
+        min-width: 0 !important; max-width: 100% !important; background: #fdf9f4 !important;
+        border: 1px solid rgba(237,219,203,0.9) !important; border-radius: 14px !important;
+        box-shadow: inset 0 1px 0 rgba(255,255,255,0.9) !important;
+        overflow: hidden !important; padding: 4px 6px !important; animation: none !important;
+    }
+    .products-dropdown-menu li { border-bottom: 1px solid rgba(237,219,203,0.7); }
+    .products-dropdown-menu li:last-child { border-bottom: none; }
+    .products-dropdown-menu .dropdown-item {
+        padding: 10px 16px;  display: flex; align-items: center; justify-content: center;
+        border-radius: 10px; transition: background 0.18s ease;
+    }
+    .products-dropdown-menu .dropdown-item:hover { background: rgba(176,42,38,0.05) !important; }
+    .products-dropdown-menu .dropdown-item img { max-height: 46px !important; max-width: 160px !important; }
+    .new-dropdown-item { border-bottom: 1px solid rgba(237,219,203,0.7); }
+    .new-dropdown-item:last-child { border-bottom: none; }
+    .new-dropdown-link { padding: 12px 20px; gap: 16px; justify-content: center; }
+    .new-dropdown-logo { max-height: 32px !important; max-width: 130px !important; }
+    .new-badge-img     { width: 44px !important; }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .main-navbar .navbar-collapse { padding: 6px 20px 18px; }
+    .main-navbar .nav-link { font-size: 0.82rem !important; padding: 14px 10px !important; }
+    .products-dropdown-menu .dropdown-item img { max-height: 50px !important; }
+}
+
+@media (max-width: 767.98px) {
+    .main-navbar .navbar-collapse { padding: 4px 10px 12px; }
+}
+
+@media (max-width: 480px) {
+    body { padding-top: 54px; }
+    .main-navbar .container        { padding: 0 10px; }
+    .main-navbar .navbar-brand img { height: 34px !important; }
+    .main-navbar .social-icons a   { width: 30px; height: 30px; font-size: 0.82rem; }
+    .main-navbar .navbar-toggler   { padding: 5px 8px !important; }
+    .main-navbar .nav-link         { font-size: 0.75rem !important; padding: 11px 6px !important; letter-spacing: 1px !important; }
+    .products-dropdown-menu .dropdown-item img { height: 40px !important; max-width: 130px !important; }
+    .new-dropdown-logo { max-height: 28px !important; max-width: 110px !important; }
+}
+
+html, body { overflow-x: hidden; }
+.main-navbar { max-width: 100%; }
+
+
+/* ==========================================================================
+   HERO SECTION
+   ========================================================================== */
+.services-hero {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1920 / 860;
+    min-height: 480px;
+    overflow: hidden;
+}
+
+.services-hero-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+}
+
+.services-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+.services-hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 60px 72px;
+    max-width: 680px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* ==========================================================================
+   SERVICES TITLE
+   ========================================================================== */
+.services-main-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: 3.4rem;
+    color: #2c1a0e;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    line-height: 1;
+    margin-bottom: 10px;
+    margin-top: -40px;
+}
+.services-title-divider {
+    width: 160px;
+    height: 1.5px;
+    background-color: #c9a05c;
+    border: none;
+    margin: 0 0 30px 0;
+    position: relative;
+}
+.services-title-divider::after {
+    content: '';
+    position: absolute;
+    left: 0; top: -3px;
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background-color: #c9a05c;
+}
+
+/* ==========================================================================
+   WHITE LABEL CONTENT
+   ========================================================================== */
+.services-section-title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    font-size: 1.25rem;
+    color: #b9863f;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+.services-body-text {
+    font-size: 0.92rem;
+    color: #3a2a1a;
+    line-height: 1.75;
+    margin-bottom: 10px;
+    max-width: 520px;
+}
+.services-bold-line {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #2c1a0e;
+    margin-bottom: 28px;
+    max-width: 520px;
+}
+
+/* ==========================================================================
+   CONTACT BOX — base styles
+   ========================================================================== */
+.services-contact-box {
+    border: 1.5px solid #d9c5b0;
+    border-radius: 10px;
+    padding: 22px 26px;
+    background-color: rgba(255,255,255,0.75);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    
+}
+.services-contact-text h4 {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #2c1a0e;
+    margin-bottom: 4px;
+}
+.services-contact-text p {
+    font-size: 0.8rem;
+    color: #6b4f38;
+}
+.services-contact-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #2c1a0e;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 13px 22px;
+    border-radius: 6px;
+    white-space: nowrap;
+    transition: background-color 0.25s ease, transform 0.2s ease;
+    flex-shrink: 0;
+}
+.services-contact-btn:hover {
+    background-color: #b9863f;
+    transform: translateX(3px);
+}
+
+/* الديسكتوب: Contact جوّا الـ hero، بدون margin زيادة */
+.services-contact-desktop {
+    display: flex;
+    max-width: 600px;
+    margin-top: -2px ;
+    margin-left: -20px;
+}
+
+/* الموبايل: Contact بره الـ hero، مخفي على الديسكتوب */
+.services-contact-mobile {
+    display: none;
+}
+
+/* ==========================================================================
+   BENEFITS SECTION
+   ========================================================================== */
+.services-benefits {
+    padding: 70px 60px 80px;
+    background-color: #fdf6ef;
+}
+.services-benefits-title {
+    text-align: center;
+    margin-bottom: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.services-benefits-title::before,
+.services-benefits-title::after {
+    content: '';
+    flex: 1;
+    max-width: 160px;
+    height: 1px;
+    background-color: #c9a05c;
+    opacity: 0.6;
+}
+.services-benefits-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 700;
+    font-size: 1.45rem;
+    color: #2c1a0e;
+    white-space: nowrap;
+}
+.services-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.benefit-item {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 18px;
+}
+.benefit-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background-color: #f3e3c8;
+    color: #6b3d1e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    flex-shrink: 0;
+}
+.benefit-text h4 {
+    font-size: 0.82rem;
+    font-weight: 800;
+    color: #2c1a0e;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+.benefit-text p {
+    font-size: 0.8rem;
+    color: #5a4636;
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   RESPONSIVE — تابلت (991px وأقل)
+   ========================================================================== */
+@media (max-width: 991.98px) {
+    .services-hero-content { padding: 40px 36px; max-width: 58%; }
+    .services-main-title { font-size: 2.4rem; }
+    .services-contact-desktop { margin-top: -80px; margin-left: 0; }
+    .services-benefits { padding: 50px 30px 60px; }
+    .services-benefits-grid { grid-template-columns: repeat(2, 1fr); gap: 32px; }
+}
+
+/* ==========================================================================
+   RESPONSIVE — موبايل (767px وأقل)
+   الترتيب: نص → صورة → contact → benefits
+   ========================================================================== */
+@media (max-width: 767.98px) {
+
+    /* الـ hero يتحول لعمود: النص فوق، الصورة تحته */
+    .services-hero {
+        aspect-ratio: unset;
+        min-height: unset;
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* إلغاء الـ overlay */
+    .services-hero::before { display: none; }
+
+    /* الصورة: block عادي تحت النص */
+    .services-hero-bg {
+        position: relative;
+        order: 2;
+        width: 100%;
+        height: 260px;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    /* النص: فوق بخلفية فاتحة */
+    .services-hero-content {
+        position: relative;
+        order: 1;
+        max-width: 100%;
+        width: 100%;
+        padding: 36px 22px 28px;
+        background-color: #fdf6ef;
+        justify-content: flex-start;
+    }
+
+    /* Contact الديسكتوب: مخفي على الموبايل */
+    .services-contact-desktop { display: none; }
+
+    /* Contact الموبايل: ظاهر تحت الـ hero (بعد الصورة) */
+    .services-contact-mobile {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 14px;
+        text-align: center;
+        margin: 24px 16px 40px;
+        padding: 24px 20px;
+        border: 1.5px solid #d9c5b0;
+        border-radius: 10px;
+        background-color: #fdf6ef;
+        backdrop-filter: none;
+    }
+    .services-contact-mobile .services-contact-text h4 {
+        font-size: 0.95rem;
+        font-weight: 700;
+    }
+    .services-contact-mobile .services-contact-text p {
+        font-size: 0.82rem;
+        color: #6b4f38;
+        margin-top: 4px;
+    }
+    .services-contact-mobile .services-contact-btn {
+        width: 100%;
+        justify-content: center;
+        padding: 14px;
+        font-size: 0.82rem;
+        background-color: #3d1f0a;
+        margin-top: 6px;
+    }
+
+    /* النصوص في الموبايل */
+    .services-main-title { font-size: 2.2rem; margin-top: 0; }
+    .services-section-title { font-size: 1.05rem; }
+    .services-body-text { font-size: 0.9rem; line-height: 1.75; }
+    .services-bold-line { font-size: 0.9rem; margin-bottom: 0; }
+
+    /* Benefits */
+    .services-benefits { padding: 44px 20px 56px; }
+    .services-benefits-grid { grid-template-columns: 1fr; gap: 28px; }
+    .services-benefits-title h2 { font-size: 1.1rem; white-space: normal; text-align: center; }
+}@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,600&family=Poppins:wght@300;400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fdf6ef;
+    color: #2c1a0e;
+    overflow-x: hidden;
+    width: 100%;
+    position: relative;
+}
+
+/* ==========================================================================
+   HERO SECTION
+   ========================================================================== */
+.services-hero {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1920 / 860;
+    min-height: 480px;
+    overflow: hidden;
+}
+
+.services-hero-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+}
+
+.services-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+.services-hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 60px 72px;
+    max-width: 680px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* ==========================================================================
+   SERVICES TITLE
+   ========================================================================== */
+.services-main-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: 3.4rem;
+    color: #2c1a0e;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    line-height: 1;
+    margin-bottom: 10px;
+    margin-top: -40px;
+}
+.services-title-divider {
+    width: 160px;
+    height: 1.5px;
+    background-color: #c9a05c;
+    border: none;
+    margin: 0 0 30px 0;
+    position: relative;
+}
+.services-title-divider::after {
+    content: '';
+    position: absolute;
+    left: 0; top: -3px;
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background-color: #c9a05c;
+}
+
+/* ==========================================================================
+   WHITE LABEL CONTENT
+   ========================================================================== */
+.services-section-title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    font-size: 1.25rem;
+    color: #b9863f;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+.services-body-text {
+    font-size: 0.92rem;
+    color: #3a2a1a;
+    line-height: 1.75;
+    margin-bottom: 10px;
+    max-width: 520px;
+}
+.services-bold-line {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #2c1a0e;
+    margin-bottom: 28px;
+    max-width: 520px;
+}
+
+/* ==========================================================================
+   CONTACT BOX — base styles
+   ========================================================================== */
+.services-contact-box {
+    border: 1.5px solid #d9c5b0;
+    border-radius: 10px;
+    padding: 22px 26px;
+    background-color: rgba(255,255,255,0.75);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    
+}
+.services-contact-text h4 {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #2c1a0e;
+    margin-bottom: 4px;
+}
+.services-contact-text p {
+    font-size: 0.8rem;
+    color: #6b4f38;
+}
+.services-contact-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #2c1a0e;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 13px 22px;
+    border-radius: 6px;
+    white-space: nowrap;
+    transition: background-color 0.25s ease, transform 0.2s ease;
+    flex-shrink: 0;
+}
+.services-contact-btn:hover {
+    background-color: #b9863f;
+    transform: translateX(3px);
+}
+
+/* الديسكتوب: Contact جوّا الـ hero، بدون margin زيادة */
+.services-contact-desktop {
+    display: flex;
+    max-width: 600px;
+    margin-top: -2px ;
+    margin-left: -20px;
+}
+
+/* الموبايل: Contact بره الـ hero، مخفي على الديسكتوب */
+.services-contact-mobile {
+    display: none;
+}
+
+/* ==========================================================================
+   BENEFITS SECTION
+   ========================================================================== */
+.services-benefits {
+    padding: 70px 60px 80px;
+    background-color: #fdf6ef;
+}
+.services-benefits-title {
+    text-align: center;
+    margin-bottom: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.services-benefits-title::before,
+.services-benefits-title::after {
+    content: '';
+    flex: 1;
+    max-width: 160px;
+    height: 1px;
+    background-color: #c9a05c;
+    opacity: 0.6;
+}
+.services-benefits-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 700;
+    font-size: 1.45rem;
+    color: #2c1a0e;
+    white-space: nowrap;
+}
+.services-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.benefit-item {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 18px;
+}
+.benefit-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background-color: #f3e3c8;
+    color: #6b3d1e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    flex-shrink: 0;
+}
+.benefit-text h4 {
+    font-size: 0.82rem;
+    font-weight: 800;
+    color: #2c1a0e;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+.benefit-text p {
+    font-size: 0.8rem;
+    color: #5a4636;
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   RESPONSIVE — تابلت (991px وأقل)
+   ========================================================================== */
+@media (max-width: 991.98px) {
+    .services-hero-content { padding: 40px 36px; max-width: 58%; }
+    .services-main-title { font-size: 2.4rem; }
+    .services-contact-desktop { margin-top: -80px; margin-left: 0; }
+    .services-benefits { padding: 50px 30px 60px; }
+    .services-benefits-grid { grid-template-columns: repeat(2, 1fr); gap: 32px; }
+}
+
+/* ==========================================================================
+   RESPONSIVE — موبايل (767px وأقل)
+   الترتيب: نص → صورة → contact → benefits
+   ========================================================================== */
+@media (max-width: 767.98px) {
+
+    /* الـ hero يتحول لعمود: النص فوق، الصورة تحته */
+    .services-hero {
+        aspect-ratio: unset;
+        min-height: unset;
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* إلغاء الـ overlay */
+    .services-hero::before { display: none; }
+
+    /* الصورة: block عادي تحت النص */
+    .services-hero-bg {
+        position: relative;
+        order: 2;
+        width: 100%;
+        height: 260px;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    /* النص: فوق بخلفية فاتحة */
+    .services-hero-content {
+        position: relative;
+        order: 1;
+        max-width: 100%;
+        width: 100%;
+        padding: 36px 22px 28px;
+        background-color: #fdf6ef;
+        justify-content: flex-start;
+    }
+
+    /* Contact الديسكتوب: مخفي على الموبايل */
+    .services-contact-desktop { display: none; }
+
+    /* Contact الموبايل: ظاهر تحت الـ hero (بعد الصورة) */
+    .services-contact-mobile {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 14px;
+        text-align: center;
+        margin: 24px 16px 40px;
+        padding: 24px 20px;
+        border: 1.5px solid #d9c5b0;
+        border-radius: 10px;
+        background-color: #fdf6ef;
+        backdrop-filter: none;
+        max-width: 100%;
+    }
+    .services-contact-mobile .services-contact-text h4 {
+        font-size: 0.95rem;
+        font-weight: 700;
+    }
+    .services-contact-mobile .services-contact-text p {
+        font-size: 0.82rem;
+        color: #6b4f38;
+        margin-top: 4px;
+    }
+    .services-contact-mobile .services-contact-btn {
+        width: 100%;
+        justify-content: center;
+        padding: 14px;
+        font-size: 0.82rem;
+        background-color: #3d1f0a;
+        margin-top: 6px;
+    }
+
+    /* النصوص في الموبايل */
+    .services-main-title { font-size: 2.2rem; margin-top: 0; letter-spacing: 2px; }
+    .services-section-title { font-size: 1.05rem; }
+    .services-body-text { font-size: 0.9rem; line-height: 1.75; max-width: 100%; }
+    .services-bold-line { font-size: 0.9rem; margin-bottom: 0; max-width: 100%; }
+
+    /* Benefits */
+    .services-benefits { padding: 44px 20px 56px; }
+    .services-benefits-grid { grid-template-columns: 1fr; gap: 28px; }
+    .services-benefits-title h2 { font-size: 1.1rem; white-space: normal; text-align: center; }
+    .services-benefits-title::before,
+    .services-benefits-title::after { max-width: 60px; }
+}
+
+/* ==========================================================================
+   RESPONSIVE — موبايل متوسط (575.98px وأقل)
+   ========================================================================== */
+@media (max-width: 575.98px) {
+    .services-hero-bg { height: 220px; }
+    .services-hero-content { padding: 30px 18px 24px; }
+    .services-main-title { font-size: 1.9rem; }
+    .services-section-title { font-size: 0.95rem; letter-spacing: 1px; }
+    .services-body-text { font-size: 0.85rem; }
+    .services-bold-line { font-size: 0.85rem; }
+
+    .services-contact-mobile {
+        margin: 20px 14px 32px;
+        padding: 20px 16px;
+    }
+    .services-contact-mobile .services-contact-text h4 { font-size: 0.88rem; }
+    .services-contact-mobile .services-contact-text p { font-size: 0.78rem; }
+    .services-contact-mobile .services-contact-btn { font-size: 0.78rem; padding: 13px; }
+
+    .services-benefits { padding: 36px 16px 44px; }
+    .services-benefits-title { margin-bottom: 40px; gap: 12px; }
+    .services-benefits-title h2 { font-size: 1rem; }
+    .benefit-icon { width: 50px; height: 50px; font-size: 1.2rem; }
+    .benefit-text h4 { font-size: 0.78rem; }
+    .benefit-text p { font-size: 0.76rem; line-height: 1.55; }
+}
+
+/* ==========================================================================
+   RESPONSIVE — موبايل صغير جداً (380px وأقل)
+   ========================================================================== */
+@media (max-width: 380px) {
+    .services-hero-bg { height: 190px; }
+    .services-hero-content { padding: 26px 16px 20px; }
+    .services-main-title { font-size: 1.6rem; letter-spacing: 1px; margin-bottom: 6px; }
+    .services-title-divider { width: 110px; margin-bottom: 20px; }
+    .services-section-title { font-size: 0.85rem; }
+    .services-body-text { font-size: 0.8rem; line-height: 1.65; }
+    .services-bold-line { font-size: 0.8rem; }
+
+    .services-contact-mobile { margin: 18px 10px 28px; padding: 18px 14px; }
+    .services-contact-mobile .services-contact-text h4 { font-size: 0.82rem; }
+    .services-contact-mobile .services-contact-text p { font-size: 0.74rem; }
+
+    .services-benefits { padding: 30px 14px 40px; }
+    .benefit-item { gap: 14px; }
+    .benefit-icon { width: 44px; height: 44px; font-size: 1.05rem; }
+    .benefit-text h4 { font-size: 0.74rem; }
+    .benefit-text p { font-size: 0.72rem; }
+}
+
+/* ==========================================================================
+   RESPONSIVE — موبايل بالوضع الأفقي (landscape)
+   ========================================================================== */
+@media (max-width: 900px) and (max-height: 480px) and (orientation: landscape) {
+    .services-hero-bg { height: 160px; }
+    .services-hero-content { padding: 20px 24px; }
+    .services-main-title { font-size: 1.7rem; margin-bottom: 4px; }
+    .services-title-divider { margin-bottom: 14px; }
+}
+
+/* ==========================================================================
+   NEW ADDITIONS — language toggle button + Arabic mode
+   ========================================================================== */
+
+.lang-toggle-btn {
+    position: fixed;
+    top: 18px;
+    right: 18px;
+    z-index: 999;
+    background-color: #2c1a0e;
+    color: #ffffff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 0.82rem;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 6px 16px rgba(44,26,14,0.32);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    margin-top:65px;
+   
+}
+.lang-toggle-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(44,26,14,0.4);
+}
+.lang-toggle-btn i { font-size: 0.9rem; }
+
+@media (max-width: 480px) {
+    .lang-toggle-btn {
+        top: 12px;
+        right: 12px;
+        padding: 8px 14px;
+        font-size: 0.75rem;
+
+    }
+}
+
+/* Arabic language mode — text only, layout/order untouched */
+body.lang-ar {
+    font-family: 'Tajawal', sans-serif;
+}
+body.lang-ar .services-main-title,
+body.lang-ar .services-section-title,
+body.lang-ar .services-body-text,
+body.lang-ar .services-bold-line,
+body.lang-ar .services-contact-text h4,
+body.lang-ar .services-contact-text p,
+body.lang-ar .services-contact-btn,
+body.lang-ar .services-benefits-title h2,
+body.lang-ar .benefit-text h4,
+body.lang-ar .benefit-text p {
+    font-family: 'Tajawal', sans-serif;
+    direction: rtl;
+}
