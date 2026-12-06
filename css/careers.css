@@ -464,12 +464,6 @@ html, body { overflow-x: hidden; }
     color: #3d7a55;
 }
 
-/* رسالة الخطأ: نفس شكل رسالة النجاح بس أحمر */
-.careers-error { background: #fdeeee; border-color: #f2c4c4; }
-.careers-error > i { color: #d64545; }
-.careers-error strong { color: #9b2c2c; }
-.careers-error p, .careers-error .careers-success-close { color: #a94747; }
-
 /* ---------- زرار تغيير اللغة (ثابت) ---------- */
 .lang-toggle {
     position: fixed;

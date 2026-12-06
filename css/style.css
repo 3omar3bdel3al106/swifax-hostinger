@@ -329,7 +329,11 @@ html, body { overflow-x: hidden; }
     .header-content-wrapper .hero-desc     { font-size: 0.9rem !important; max-width: 85% !important; margin: 0 auto 15px !important; }
     .button-group { align-items: center !important; gap: 8px !important; margin-top: 10px !important; }
     .button-group .btn { min-width: 200px; }
-    .custom-slider-btn { display: none !important; }
+    /* الأسهم ظاهرة في الموبايل والتابلت: أصغر وتحت جنب النقط */
+    .custom-slider-btn { display: flex !important; width: auto !important; top: auto !important; bottom: 10px !important; height: auto !important; opacity: 1 !important; }
+    .carousel-control-prev.custom-slider-btn { left: 16px !important; }
+    .carousel-control-next.custom-slider-btn { right: 16px !important; }
+    .carousel-icon-box { width: 36px; height: 36px; font-size: 0.8rem; }
 }
 @media (max-width: 575.98px) {
     .carousel-item { height: 58vh !important; min-height: 400px !important; }
@@ -733,10 +737,11 @@ html, body { overflow-x: hidden; }
 }
 .ticker-track {
     display: inline-flex;
-    animation: ticker-scroll 25s linear infinite;
+    animation: ticker-scroll 40s linear infinite;
+    will-change: transform;
 }
 .ticker-bar:hover .ticker-track { animation-play-state: paused; }
-.ticker-group { display: inline-flex; align-items: center; }
+.ticker-group { display: inline-flex; align-items: center; flex-shrink: 0; }
 .ticker-item {
     color: #fdf3e9; font-family: 'Inter', sans-serif;
     font-size: 0.85rem; font-weight: 700; letter-spacing: 3px;
@@ -845,37 +850,38 @@ html, body { overflow-x: hidden; }
 
 @media (max-width: 575.98px) {
     .ticker-item { font-size: 0.75rem; letter-spacing: 2px; }
-    .ticker-track { animation-duration: 18s; }
+    .ticker-track { animation-duration: 30s; }
 }
 @media (max-width: 991.98px) { .events-main-title { font-size: 2.3rem; } .events-timeline-line { display: none; } .event-card-img { height: 300px;  } }
 @media (max-width: 767.98px) { .events-section { padding: 55px 0; } .events-main-title { font-size: 1.9rem; } }
 
 /* =====================================================
    سلايدر الإيفنتات بالأسهم — CSS بس من غير JavaScript
+   عدد الكروت: 5  (لو زودت كارت، زوّد --count ورقم جديد في الأماكن اللي عليها علامة ★)
    ===================================================== */
 .ev-radio { position: absolute; opacity: 0; pointer-events: none; }
 
-.ev-wrap { position: relative; --visible: 3; --pos: 0; }
+.ev-wrap {
+    position: relative;
+    --count: 5;            /* ★ عدد الكروت */
+    --visible: 3;          /* عدد الكروت الظاهرة */
+    --pos: 0;
+    --max: calc(var(--count) - var(--visible));
+}
 @media (max-width: 991.98px) { .ev-wrap { --visible: 2; } }
 @media (max-width: 767.98px) { .ev-wrap { --visible: 1; } }
 
-/* مكان كل كارت */
+/* مكان كل كارت ★ */
 #ev-1:checked ~ .ev-wrap { --pos: 1; }
 #ev-2:checked ~ .ev-wrap { --pos: 2; }
 #ev-3:checked ~ .ev-wrap { --pos: 3; }
-@media (min-width: 992px) {
-    #ev-2:checked ~ .ev-wrap, #ev-3:checked ~ .ev-wrap { --pos: 1; }
-}
-@media (min-width: 768px) and (max-width: 991.98px) {
-    #ev-3:checked ~ .ev-wrap { --pos: 2; }
-}
+#ev-4:checked ~ .ev-wrap { --pos: 4; }
 
 .ev-viewport { overflow: hidden; margin: 0 -12px; padding-bottom: 30px; margin-bottom: -30px; }
-.ev-slide .event-card:hover { box-shadow: 0 16px 34px rgba(61,31,10,0.16); }
 .ev-track {
     display: flex;
     align-items: stretch;
-    transform: translateX(calc(var(--pos) * -100% / var(--visible)));
+    transform: translateX(calc(min(var(--pos), var(--max)) * -100% / var(--visible)));
     transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
 }
 .ev-slide {
@@ -888,6 +894,7 @@ html, body { overflow-x: hidden; }
 /* كل الكروت بنفس الطول */
 .ev-slide .event-card { flex: 1 1 auto; display: flex; flex-direction: column; }
 .ev-slide .event-card-body { flex: 1 1 auto; }
+.ev-slide .event-card:hover { box-shadow: 0 16px 34px rgba(61,31,10,0.16); }
 
 /* الأسهم */
 .ev-arrow {
@@ -910,13 +917,12 @@ html, body { overflow-x: hidden; }
 .ev-prev { left: -22px; }
 .ev-next { right: -22px; }
 
-/* السهم المناسب يظهر حسب الكارت الحالي */
+/* في كل خطوة: سهم للي قبلها وسهم للي بعدها ★ */
 #ev-0:checked ~ .ev-wrap .ev-next-1,
-#ev-1:checked ~ .ev-wrap .ev-prev-0,
-#ev-1:checked ~ .ev-wrap .ev-next-2,
-#ev-2:checked ~ .ev-wrap .ev-prev-1,
-#ev-2:checked ~ .ev-wrap .ev-next-3,
-#ev-3:checked ~ .ev-wrap .ev-prev-2 { display: flex; }
+#ev-1:checked ~ .ev-wrap .ev-prev-0, #ev-1:checked ~ .ev-wrap .ev-next-2,
+#ev-2:checked ~ .ev-wrap .ev-prev-1, #ev-2:checked ~ .ev-wrap .ev-next-3,
+#ev-3:checked ~ .ev-wrap .ev-prev-2, #ev-3:checked ~ .ev-wrap .ev-next-4,
+#ev-4:checked ~ .ev-wrap .ev-prev-3 { display: flex; }
 
 /* النقط */
 .ev-dots { display: flex; justify-content: center; gap: 10px; margin: 26px 0 34px; }
@@ -929,32 +935,25 @@ html, body { overflow-x: hidden; }
 #ev-0:checked ~ .ev-wrap .ev-dot-0,
 #ev-1:checked ~ .ev-wrap .ev-dot-1,
 #ev-2:checked ~ .ev-wrap .ev-dot-2,
-#ev-3:checked ~ .ev-wrap .ev-dot-3 { background: #b02a26; width: 28px; border-radius: 10px; }
+#ev-3:checked ~ .ev-wrap .ev-dot-3,
+#ev-4:checked ~ .ev-wrap .ev-dot-4 { background: #b02a26; width: 28px; border-radius: 10px; }
 
-/* لابتوب: 3 كروت ظاهرين → خطوتين بس */
+/* لابتوب: 3 ظاهرين → 3 خطوات (0،1،2) */
 @media (min-width: 992px) {
-    .ev-next-2, .ev-next-3, .ev-dot-2, .ev-dot-3 { display: none !important; }
-    #ev-2:checked ~ .ev-wrap .ev-prev-1,
-    #ev-3:checked ~ .ev-wrap .ev-prev-2 { display: none; }
-    #ev-2:checked ~ .ev-wrap .ev-prev-0,
-    #ev-3:checked ~ .ev-wrap .ev-prev-0 { display: flex; }
-    #ev-2:checked ~ .ev-wrap .ev-dot-1,
-    #ev-3:checked ~ .ev-wrap .ev-dot-1 { background: #b02a26; width: 28px; border-radius: 10px; }
+    .ev-next-3, .ev-next-4, .ev-dot-3, .ev-dot-4 { display: none !important; }
 }
-/* تابلت: كارتين ظاهرين → 3 خطوات */
+/* تابلت: 2 ظاهرين → 4 خطوات (0..3) */
 @media (min-width: 768px) and (max-width: 991.98px) {
     .ev-arrow { top: 213px; }
-    .ev-next-3, .ev-dot-3 { display: none !important; }
-    #ev-3:checked ~ .ev-wrap .ev-prev-2 { display: none; }
-    #ev-3:checked ~ .ev-wrap .ev-prev-1 { display: flex; }
-    #ev-3:checked ~ .ev-wrap .ev-dot-2 { background: #b02a26; width: 28px; border-radius: 10px; }
+    .ev-next-4, .ev-dot-4 { display: none !important; }
 }
-/* موبايل: كارت واحد → 4 خطوات، والأسهم جوه الصورة */
+/* موبايل: كارت واحد → 5 خطوات، والأسهم جوه الصورة */
 @media (max-width: 767.98px) {
     .ev-arrow { top: 213px; width: 38px; height: 38px; }
     .ev-prev { left: 4px; }
     .ev-next { right: 4px; }
 }
+
 /* ==========================================================================
    CERTIFICATIONS
    ========================================================================== */
@@ -1055,4 +1054,18 @@ html, body { overflow-x: hidden; }
 @media (max-width: 767.98px) {
     .footer-logo { height: 55px; }
     .footer-copyright { margin-top: 36px; }
+}
+/* =====================================================
+   صور الإيفنتات تبان كاملة من غير قص (كل الشاشات)
+   ===================================================== */
+.event-card-img { background: radial-gradient(ellipse at center, #fbf5ee 0%, #efe3d6 100%); }
+.event-img-slide img {
+    object-fit: contain !important;
+    object-position: center !important;
+}
+.event-card:hover .event-img-slide img { transform: none; }
+.event-img-dots { background: rgba(61,31,10,0.35); padding: 4px 8px; border-radius: 10px; }
+@media (max-width: 767.98px) {
+    .event-card-img { height: 280px; }
+    .ev-arrow { top: 203px; }
 }
