@@ -1160,3 +1160,18 @@ html[dir="rtl"] .sticks-info { text-align: right; }
 @media (max-width: 900px) {
     .sticks-slides { max-width: 460px; margin: 0 auto; }
 }
+
+/* ===== لوجو العنوان (صورة) ===== */
+.sticks-logo {
+    display: block;
+    height: 66px;
+    width: auto;
+    max-width: 92%;
+    margin: 0 auto;
+    object-fit: contain;
+}
+@media (max-width: 900px) { .sticks-logo { height: 52px; } }
+@media (max-width: 600px) {
+    .sticks-logo { height: auto; width: 74%; max-width: 330px; }
+    .sticks-logo--ivory { width: 96%; max-width: 440px; }
+}
