@@ -1054,7 +1054,7 @@ html[dir="rtl"] .molto-partners-cards { justify-content: flex-end; }
 .sticks-track {
     display: flex;
     width: max-content;
-    animation: sticks-glide 38s linear infinite;
+    animation: sticks-glide 24s linear infinite;
     will-change: transform;
 }
 .sticks-marquee:hover .sticks-track { animation-play-state: paused; }
@@ -1093,7 +1093,7 @@ html[dir="rtl"] .sticks-info { text-align: right; }
     .sticks-heading-ivory { font-size: 2.6rem; }
     .sticks-group { gap: 36px; padding-right: 36px; }
     .sticks-group img { height: 62px; }
-    .sticks-track { animation-duration: 28s; }
+    .sticks-track { animation-duration: 17s; }
 }
 @media (max-width: 420px) {
     .sticks-heading-logo { height: 30px; }
